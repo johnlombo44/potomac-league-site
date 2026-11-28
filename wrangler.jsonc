@@ -1,8 +1,10 @@
 {
   // Cloudflare Workers static site. Cloudflare serves everything in ./public.
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "potomac-league-site",
   "compatibility_date": "2026-11-01",
+  // Keep the free *.workers.dev address and preview links for reviewing changes.
+  "workers_dev": true,
+  "preview_urls": true,
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",
