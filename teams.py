@@ -6,7 +6,7 @@ Rosters stay empty until the 2027 Player Draft; add players to ROSTERS when they
 import datetime
 import json
 
-COACHES = {  # head coaches, from the current site — confirm for 2027
+COACHES = {  # head coaches, confirmed for 2027
     "Brewers": "Carson Carroll", "Bunt Cakes": "Ky Parrott", "Chili Dogs": "Robbie Robeson",
     "Gators": "Dane Pototsky", "Hot Wings": "Morgan Spencer", "Rough Riders": "Mitch Mendler",
     "Sliders": "Anthony Felt", "Yard Dogs": "Jeffrey Rabberman",
