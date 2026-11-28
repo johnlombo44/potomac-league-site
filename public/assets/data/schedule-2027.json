@@ -1,0 +1,762 @@
+{
+ "season": 2027,
+ "source": "PCSL_2027_Schedule_Rev2_Final",
+ "games": [
+  {
+   "game": 1,
+   "date": "2027-06-05",
+   "week": "Opening",
+   "time": "4:00 PM",
+   "away": "Brewers",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 2,
+   "date": "2027-06-05",
+   "week": "Opening",
+   "time": "7:00 PM",
+   "away": "Yard Dogs",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 3,
+   "date": "2027-06-06",
+   "week": "Opening",
+   "time": "4:00 PM",
+   "away": "Gators",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 4,
+   "date": "2027-06-06",
+   "week": "Opening",
+   "time": "7:00 PM",
+   "away": "Rough Riders",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 5,
+   "date": "2027-06-07",
+   "week": "Week 1",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 6,
+   "date": "2027-06-08",
+   "week": "Week 1",
+   "time": "4:00 PM",
+   "away": "Chili Dogs",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 7,
+   "date": "2027-06-08",
+   "week": "Week 1",
+   "time": "6:30 PM",
+   "away": "Bunt Cakes",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 8,
+   "date": "2027-06-09",
+   "week": "Week 1",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 9,
+   "date": "2027-06-09",
+   "week": "Week 1",
+   "time": "6:30 PM",
+   "away": "Brewers",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 10,
+   "date": "2027-06-10",
+   "week": "Week 1",
+   "time": "4:00 PM",
+   "away": "Hot Wings",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 11,
+   "date": "2027-06-10",
+   "week": "Week 1",
+   "time": "6:30 PM",
+   "away": "Yard Dogs",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 12,
+   "date": "2027-06-11",
+   "week": "Week 1",
+   "time": "4:00 PM",
+   "away": "Gators",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 13,
+   "date": "2027-06-11",
+   "week": "Week 1",
+   "time": "6:30 PM",
+   "away": "Rough Riders",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 14,
+   "date": "2027-06-12",
+   "week": "Week 1",
+   "time": "4:00 PM",
+   "away": "Hot Wings",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 15,
+   "date": "2027-06-12",
+   "week": "Week 1",
+   "time": "7:00 PM",
+   "away": "Chili Dogs",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 16,
+   "date": "2027-06-13",
+   "week": "Week 1",
+   "time": "7:00 PM",
+   "away": "Rough Riders",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 17,
+   "date": "2027-06-14",
+   "week": "Week 2",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 18,
+   "date": "2027-06-14",
+   "week": "Week 2",
+   "time": "6:30 PM",
+   "away": "Chili Dogs",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 19,
+   "date": "2027-06-15",
+   "week": "Week 2",
+   "time": "4:00 PM",
+   "away": "Yard Dogs",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 20,
+   "date": "2027-06-15",
+   "week": "Week 2",
+   "time": "6:30 PM",
+   "away": "Bunt Cakes",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 21,
+   "date": "2027-06-16",
+   "week": "Week 2",
+   "time": "4:00 PM",
+   "away": "Hot Wings",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 22,
+   "date": "2027-06-16",
+   "week": "Week 2",
+   "time": "6:30 PM",
+   "away": "Brewers",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 23,
+   "date": "2027-06-17",
+   "week": "Week 2",
+   "time": "4:00 PM",
+   "away": "Gators",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 24,
+   "date": "2027-06-17",
+   "week": "Week 2",
+   "time": "6:30 PM",
+   "away": "Rough Riders",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 25,
+   "date": "2027-06-18",
+   "week": "Week 2",
+   "time": "4:00 PM",
+   "away": "Chili Dogs",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 26,
+   "date": "2027-06-18",
+   "week": "Week 2",
+   "time": "6:30 PM",
+   "away": "Hot Wings",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 27,
+   "date": "2027-06-19",
+   "week": "Week 2",
+   "time": "1:00 PM",
+   "away": "Sliders",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 28,
+   "date": "2027-06-19",
+   "week": "Week 2",
+   "time": "7:00 PM",
+   "away": "Yard Dogs",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 29,
+   "date": "2027-06-20",
+   "week": "Week 2",
+   "time": "10:00 AM",
+   "away": "Gators",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 30,
+   "date": "2027-06-20",
+   "week": "Week 2",
+   "time": "1:00 PM",
+   "away": "Bunt Cakes",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 31,
+   "date": "2027-06-20",
+   "week": "Week 2",
+   "time": "7:00 PM",
+   "away": "Brewers",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 32,
+   "date": "2027-06-21",
+   "week": "Week 3",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 33,
+   "date": "2027-06-22",
+   "week": "Week 3",
+   "time": "4:00 PM",
+   "away": "Bunt Cakes",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 34,
+   "date": "2027-06-22",
+   "week": "Week 3",
+   "time": "6:30 PM",
+   "away": "Chili Dogs",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 35,
+   "date": "2027-06-23",
+   "week": "Week 3",
+   "time": "4:00 PM",
+   "away": "Rough Riders",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 36,
+   "date": "2027-06-23",
+   "week": "Week 3",
+   "time": "6:30 PM",
+   "away": "Gators",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 37,
+   "date": "2027-06-24",
+   "week": "Week 3",
+   "time": "4:00 PM",
+   "away": "Yard Dogs",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 38,
+   "date": "2027-06-24",
+   "week": "Week 3",
+   "time": "6:30 PM",
+   "away": "Hot Wings",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 39,
+   "date": "2027-06-25",
+   "week": "Week 3",
+   "time": "4:00 PM",
+   "away": "Bunt Cakes",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 40,
+   "date": "2027-06-25",
+   "week": "Week 3",
+   "time": "6:30 PM",
+   "away": "Brewers",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 41,
+   "date": "2027-06-26",
+   "week": "Week 3",
+   "time": "10:00 AM",
+   "away": "Chili Dogs",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 42,
+   "date": "2027-06-26",
+   "week": "Week 3",
+   "time": "1:00 PM",
+   "away": "Hot Wings",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 43,
+   "date": "2027-06-27",
+   "week": "Week 3",
+   "time": "1:00 PM",
+   "away": "Yard Dogs",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 44,
+   "date": "2027-06-27",
+   "week": "Week 3",
+   "time": "4:00 PM",
+   "away": "Rough Riders",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 45,
+   "date": "2027-06-27",
+   "week": "Week 3",
+   "time": "7:00 PM",
+   "away": "Bunt Cakes",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 46,
+   "date": "2027-06-28",
+   "week": "Week 4",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 47,
+   "date": "2027-06-29",
+   "week": "Week 4",
+   "time": "4:00 PM",
+   "away": "Chili Dogs",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 48,
+   "date": "2027-06-29",
+   "week": "Week 4",
+   "time": "6:30 PM",
+   "away": "Yard Dogs",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 49,
+   "date": "2027-06-30",
+   "week": "Week 4",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 50,
+   "date": "2027-06-30",
+   "week": "Week 4",
+   "time": "6:30 PM",
+   "away": "Gators",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 51,
+   "date": "2027-07-01",
+   "week": "Week 4",
+   "time": "4:00 PM",
+   "away": "Rough Riders",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 52,
+   "date": "2027-07-01",
+   "week": "Week 4",
+   "time": "6:30 PM",
+   "away": "Brewers",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 53,
+   "date": "2027-07-02",
+   "week": "Week 4",
+   "time": "4:00 PM",
+   "away": "Hot Wings",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 54,
+   "date": "2027-07-02",
+   "week": "Week 4",
+   "time": "6:30 PM",
+   "away": "Gators",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 55,
+   "date": "2027-07-03",
+   "week": "Week 4",
+   "time": "1:00 PM",
+   "away": "Yard Dogs",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 56,
+   "date": "2027-07-03",
+   "week": "Week 4",
+   "time": "4:00 PM",
+   "away": "Brewers",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 57,
+   "date": "2027-07-04",
+   "week": "Week 4",
+   "time": "7:00 PM",
+   "away": "Bunt Cakes",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 58,
+   "date": "2027-07-05",
+   "week": "Week 5",
+   "time": "4:00 PM",
+   "away": "Rough Riders",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 59,
+   "date": "2027-07-05",
+   "week": "Week 5",
+   "time": "6:30 PM",
+   "away": "Yard Dogs",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 60,
+   "date": "2027-07-06",
+   "week": "Week 5",
+   "time": "4:00 PM",
+   "away": "Chili Dogs",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 61,
+   "date": "2027-07-06",
+   "week": "Week 5",
+   "time": "6:30 PM",
+   "away": "Bunt Cakes",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 62,
+   "date": "2027-07-07",
+   "week": "Week 5",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 63,
+   "date": "2027-07-07",
+   "week": "Week 5",
+   "time": "6:30 PM",
+   "away": "Hot Wings",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 64,
+   "date": "2027-07-08",
+   "week": "Week 5",
+   "time": "4:00 PM",
+   "away": "Gators",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 65,
+   "date": "2027-07-08",
+   "week": "Week 5",
+   "time": "6:30 PM",
+   "away": "Chili Dogs",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 66,
+   "date": "2027-07-09",
+   "week": "Week 5",
+   "time": "6:30 PM",
+   "away": "Hot Wings",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 67,
+   "date": "2027-07-10",
+   "week": "Week 5",
+   "time": "4:00 PM",
+   "away": "Yard Dogs",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 68,
+   "date": "2027-07-10",
+   "week": "Week 5",
+   "time": "7:00 PM",
+   "away": "Rough Riders",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 69,
+   "date": "2027-07-11",
+   "week": "Week 5",
+   "time": "4:00 PM",
+   "away": "Sliders",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 70,
+   "date": "2027-07-11",
+   "week": "Week 5",
+   "time": "7:00 PM",
+   "away": "Brewers",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 71,
+   "date": "2027-07-12",
+   "week": "Week 6",
+   "time": "4:00 PM",
+   "away": "Gators",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 72,
+   "date": "2027-07-12",
+   "week": "Week 6",
+   "time": "6:30 PM",
+   "away": "Bunt Cakes",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 73,
+   "date": "2027-07-13",
+   "week": "Week 6",
+   "time": "4:00 PM",
+   "away": "Brewers",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 74,
+   "date": "2027-07-14",
+   "week": "Week 6",
+   "time": "4:00 PM",
+   "away": "Rough Riders",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 75,
+   "date": "2027-07-14",
+   "week": "Week 6",
+   "time": "6:30 PM",
+   "away": "Gators",
+   "home": "Chili Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 76,
+   "date": "2027-07-15",
+   "week": "Week 6",
+   "time": "4:00 PM",
+   "away": "Yard Dogs",
+   "home": "Brewers",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 77,
+   "date": "2027-07-15",
+   "week": "Week 6",
+   "time": "6:30 PM",
+   "away": "Bunt Cakes",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 78,
+   "date": "2027-07-16",
+   "week": "Week 6",
+   "time": "4:00 PM",
+   "away": "Hot Wings",
+   "home": "Gators",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 79,
+   "date": "2027-07-16",
+   "week": "Week 6",
+   "time": "6:30 PM",
+   "away": "Chili Dogs",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 80,
+   "date": "2027-07-17",
+   "week": "Week 6",
+   "time": "10:00 AM",
+   "away": "Sliders",
+   "home": "Yard Dogs",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 81,
+   "date": "2027-07-17",
+   "week": "Week 6",
+   "time": "7:00 PM",
+   "away": "Brewers",
+   "home": "Bunt Cakes",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 82,
+   "date": "2027-07-18",
+   "week": "Week 6",
+   "time": "10:00 AM",
+   "away": "Chili Dogs",
+   "home": "Sliders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 83,
+   "date": "2027-07-18",
+   "week": "Week 6",
+   "time": "1:00 PM",
+   "away": "Gators",
+   "home": "Rough Riders",
+   "field": "Capital One Park"
+  },
+  {
+   "game": 84,
+   "date": "2027-07-18",
+   "week": "Week 6",
+   "time": "4:00 PM",
+   "away": "Brewers",
+   "home": "Hot Wings",
+   "field": "Capital One Park"
+  }
+ ]
+}

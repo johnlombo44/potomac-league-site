@@ -1,0 +1,617 @@
+{
+ "season": 2026,
+ "final": true,
+ "updated": "2026-07-26",
+ "note": "Rough Riders hold the head-to-head tiebreaker over the Sliders. RF and RA include playoff games.",
+ "standings": [
+  {
+   "seed": 1,
+   "team": "Chili Dogs",
+   "w": 12,
+   "l": 5,
+   "pct": ".706",
+   "rf": 112,
+   "ra": 79,
+   "diff": 33
+  },
+  {
+   "seed": 2,
+   "team": "Hot Wings",
+   "w": 11,
+   "l": 6,
+   "pct": ".647",
+   "rf": 100,
+   "ra": 68,
+   "diff": 32
+  },
+  {
+   "seed": 3,
+   "team": "Bunt Cakes",
+   "w": 11,
+   "l": 6,
+   "pct": ".647",
+   "rf": 113,
+   "ra": 100,
+   "diff": 13
+  },
+  {
+   "seed": 4,
+   "team": "Brewers",
+   "w": 9,
+   "l": 9,
+   "pct": ".500",
+   "rf": 112,
+   "ra": 118,
+   "diff": -6
+  },
+  {
+   "seed": 5,
+   "team": "Yard Dogs",
+   "w": 8,
+   "l": 9,
+   "pct": ".471",
+   "rf": 132,
+   "ra": 118,
+   "diff": 14
+  },
+  {
+   "seed": 6,
+   "team": "Rough Riders",
+   "w": 6,
+   "l": 9,
+   "pct": ".400",
+   "rf": 117,
+   "ra": 113,
+   "diff": 4
+  },
+  {
+   "seed": 7,
+   "team": "Sliders",
+   "w": 7,
+   "l": 9,
+   "pct": ".438",
+   "rf": 100,
+   "ra": 106,
+   "diff": -6
+  },
+  {
+   "seed": 8,
+   "team": "Gators",
+   "w": 3,
+   "l": 14,
+   "pct": ".176",
+   "rf": 72,
+   "ra": 156,
+   "diff": -84
+  }
+ ],
+ "playoffs": [
+  {
+   "round": "Championship",
+   "date": "2026-07-25",
+   "home": "Hot Wings",
+   "homeScore": 3,
+   "away": "Yard Dogs",
+   "awayScore": 2
+  },
+  {
+   "round": "Semifinal",
+   "date": "2026-07-23",
+   "home": "Yard Dogs",
+   "homeScore": 6,
+   "away": "Gators",
+   "awayScore": 0
+  },
+  {
+   "round": "Semifinal",
+   "date": "2026-07-23",
+   "home": "Hot Wings",
+   "homeScore": 6,
+   "away": "Rough Riders",
+   "awayScore": 1
+  },
+  {
+   "round": "Round 1",
+   "date": "2026-07-21",
+   "home": "Hot Wings",
+   "homeScore": 6,
+   "away": "Sliders",
+   "awayScore": 4
+  },
+  {
+   "round": "Round 1",
+   "date": "2026-07-22",
+   "home": "Chili Dogs",
+   "homeScore": 1,
+   "away": "Gators",
+   "awayScore": 3
+  },
+  {
+   "round": "Round 1",
+   "date": "2026-07-22",
+   "home": "Brewers",
+   "homeScore": 1,
+   "away": "Yard Dogs",
+   "awayScore": 9
+  },
+  {
+   "round": "Round 1",
+   "date": "2026-07-22",
+   "home": "Bunt Cakes",
+   "homeScore": 2,
+   "away": "Rough Riders",
+   "awayScore": 7
+  }
+ ],
+ "results": [
+  {
+   "date": "2026-06-06",
+   "home": "Hot Wings",
+   "homeScore": 6,
+   "away": "Brewers",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-06-06",
+   "home": "Yard Dogs",
+   "homeScore": 2,
+   "away": "Chili Dogs",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-06-07",
+   "home": "Bunt Cakes",
+   "homeScore": 5,
+   "away": "Gators",
+   "awayScore": 4
+  },
+  {
+   "date": "2026-06-07",
+   "home": "Rough Riders",
+   "homeScore": 11,
+   "away": "Sliders",
+   "awayScore": 9
+  },
+  {
+   "date": "2026-06-09",
+   "home": "Brewers",
+   "homeScore": 7,
+   "away": "Yard Dogs",
+   "awayScore": 1
+  },
+  {
+   "date": "2026-06-09",
+   "home": "Chili Dogs",
+   "homeScore": 4,
+   "away": "Hot Wings",
+   "awayScore": 0
+  },
+  {
+   "date": "2026-06-10",
+   "home": "Gators",
+   "homeScore": 4,
+   "away": "Sliders",
+   "awayScore": 13
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Chili Dogs",
+   "homeScore": 10,
+   "away": "Brewers",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Hot Wings",
+   "homeScore": 11,
+   "away": "Yard Dogs",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Gators",
+   "homeScore": 8,
+   "away": "Brewers",
+   "awayScore": 0
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Bunt Cakes",
+   "homeScore": 2,
+   "away": "Hot Wings",
+   "awayScore": 4
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Rough Riders",
+   "homeScore": 6,
+   "away": "Chili Dogs",
+   "awayScore": 7
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Sliders",
+   "homeScore": 10,
+   "away": "Yard Dogs",
+   "awayScore": 16
+  },
+  {
+   "date": "2026-06-15",
+   "home": "Bunt Cakes",
+   "homeScore": 5,
+   "away": "Rough Riders",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-06-16",
+   "home": "Brewers",
+   "homeScore": 7,
+   "away": "Bunt Cakes",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-06-16",
+   "home": "Hot Wings",
+   "homeScore": 1,
+   "away": "Rough Riders",
+   "awayScore": 9
+  },
+  {
+   "date": "2026-06-17",
+   "home": "Sliders",
+   "homeScore": 3,
+   "away": "Chili Dogs",
+   "awayScore": 9
+  },
+  {
+   "date": "2026-06-17",
+   "home": "Gators",
+   "homeScore": 6,
+   "away": "Yard Dogs",
+   "awayScore": 23
+  },
+  {
+   "date": "2026-06-18",
+   "home": "Rough Riders",
+   "homeScore": 5,
+   "away": "Brewers",
+   "awayScore": 10
+  },
+  {
+   "date": "2026-06-18",
+   "home": "Sliders",
+   "homeScore": 0,
+   "away": "Hot Wings",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-06-19",
+   "home": "Gators",
+   "homeScore": 5,
+   "away": "Chili Dogs",
+   "awayScore": 7
+  },
+  {
+   "date": "2026-06-19",
+   "home": "Bunt Cakes",
+   "homeScore": 6,
+   "away": "Yard Dogs",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Brewers",
+   "homeScore": 0,
+   "away": "Sliders",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Hot Wings",
+   "homeScore": 4,
+   "away": "Gators",
+   "awayScore": 1
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Chili Dogs",
+   "homeScore": 5,
+   "away": "Bunt Cakes",
+   "awayScore": 7
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Yard Dogs",
+   "homeScore": 4,
+   "away": "Rough Riders",
+   "awayScore": 11
+  },
+  {
+   "date": "2026-06-23",
+   "home": "Brewers",
+   "homeScore": 4,
+   "away": "Hot Wings",
+   "awayScore": 2
+  },
+  {
+   "date": "2026-06-23",
+   "home": "Chili Dogs",
+   "homeScore": 5,
+   "away": "Yard Dogs",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-06-24",
+   "home": "Gators",
+   "homeScore": 7,
+   "away": "Bunt Cakes",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-06-24",
+   "home": "Sliders",
+   "homeScore": 9,
+   "away": "Rough Riders",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-06-25",
+   "home": "Yard Dogs",
+   "homeScore": 8,
+   "away": "Brewers",
+   "awayScore": 19
+  },
+  {
+   "date": "2026-06-25",
+   "home": "Hot Wings",
+   "homeScore": 0,
+   "away": "Chili Dogs",
+   "awayScore": 9
+  },
+  {
+   "date": "2026-06-26",
+   "home": "Rough Riders",
+   "homeScore": 16,
+   "away": "Bunt Cakes",
+   "awayScore": 6
+  },
+  {
+   "date": "2026-06-26",
+   "home": "Sliders",
+   "homeScore": 4,
+   "away": "Gators",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-06-27",
+   "home": "Brewers",
+   "homeScore": 4,
+   "away": "Chili Dogs",
+   "awayScore": 11
+  },
+  {
+   "date": "2026-06-27",
+   "home": "Hot Wings",
+   "homeScore": 4,
+   "away": "Yard Dogs",
+   "awayScore": 2
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Gators",
+   "homeScore": 7,
+   "away": "Rough Riders",
+   "awayScore": 14
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Bunt Cakes",
+   "homeScore": 2,
+   "away": "Sliders",
+   "awayScore": 4
+  },
+  {
+   "date": "2026-06-30",
+   "home": "Brewers",
+   "homeScore": 11,
+   "away": "Gators",
+   "awayScore": 2
+  },
+  {
+   "date": "2026-06-30",
+   "home": "Hot Wings",
+   "homeScore": 2,
+   "away": "Bunt Cakes",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-07-01",
+   "home": "Chili Dogs",
+   "homeScore": 9,
+   "away": "Rough Riders",
+   "awayScore": 7
+  },
+  {
+   "date": "2026-07-01",
+   "home": "Yard Dogs",
+   "homeScore": 8,
+   "away": "Sliders",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-07-02",
+   "home": "Rough Riders",
+   "homeScore": 1,
+   "away": "Hot Wings",
+   "awayScore": 7
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Brewers",
+   "homeScore": 1,
+   "away": "Sliders",
+   "awayScore": 8
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Chili Dogs",
+   "homeScore": 5,
+   "away": "Gators",
+   "awayScore": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Yard Dogs",
+   "homeScore": 7,
+   "away": "Bunt Cakes",
+   "awayScore": 16
+  },
+  {
+   "date": "2026-07-07",
+   "home": "Sliders",
+   "homeScore": 3,
+   "away": "Brewers",
+   "awayScore": 4
+  },
+  {
+   "date": "2026-07-07",
+   "home": "Gators",
+   "homeScore": 1,
+   "away": "Hot Wings",
+   "awayScore": 9
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Bunt Cakes",
+   "homeScore": 7,
+   "away": "Chili Dogs",
+   "awayScore": 6
+  },
+  {
+   "date": "2026-07-09",
+   "home": "Hot Wings",
+   "homeScore": 7,
+   "away": "Brewers",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-07-09",
+   "home": "Yard Dogs",
+   "homeScore": 1,
+   "away": "Chili Dogs",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Rough Riders",
+   "homeScore": 1,
+   "away": "Yard Dogs",
+   "awayScore": 6
+  },
+  {
+   "date": "2026-07-10",
+   "home": "Bunt Cakes",
+   "homeScore": 5,
+   "away": "Gators",
+   "awayScore": 1
+  },
+  {
+   "date": "2026-07-10",
+   "home": "Rough Riders",
+   "homeScore": 9,
+   "away": "Sliders",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Brewers",
+   "homeScore": 5,
+   "away": "Yard Dogs",
+   "awayScore": 4
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Chili Dogs",
+   "homeScore": 6,
+   "away": "Hot Wings",
+   "awayScore": 11
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Bunt Cakes",
+   "homeScore": 13,
+   "away": "Rough Riders",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Gators",
+   "homeScore": 4,
+   "away": "Sliders",
+   "awayScore": 12
+  },
+  {
+   "date": "2026-07-14",
+   "home": "Chili Dogs",
+   "homeScore": 9,
+   "away": "Brewers",
+   "awayScore": 4
+  },
+  {
+   "date": "2026-07-14",
+   "home": "Yard Dogs",
+   "homeScore": 4,
+   "away": "Hot Wings",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Rough Riders",
+   "homeScore": 8,
+   "away": "Gators",
+   "awayScore": 9
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Sliders",
+   "homeScore": 1,
+   "away": "Bunt Cakes",
+   "awayScore": 11
+  },
+  {
+   "date": "2026-07-16",
+   "home": "Gators",
+   "homeScore": 4,
+   "away": "Brewers",
+   "awayScore": 11
+  },
+  {
+   "date": "2026-07-16",
+   "home": "Bunt Cakes",
+   "homeScore": 0,
+   "away": "Hot Wings",
+   "awayScore": 6
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Brewers",
+   "homeScore": 9,
+   "away": "Bunt Cakes",
+   "awayScore": 5
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Sliders",
+   "homeScore": 6,
+   "away": "Chili Dogs",
+   "awayScore": 3
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Gators",
+   "homeScore": 1,
+   "away": "Yard Dogs",
+   "awayScore": 10
+  }
+ ]
+}

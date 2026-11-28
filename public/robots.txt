@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://potomacleague.com/sitemap.xml

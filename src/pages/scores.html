@@ -1,0 +1,57 @@
+---
+title: Scores & Standings · Potomac League
+description: Potomac League standings, playoff results and final scores.
+path: /scores/
+nav: schedule
+---
+<section class="page-title with-tabs">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/schedule/">Schedule &amp; Scores</a> <span aria-hidden="true">›</span> Scores &amp; Standings</nav>
+    <h1 class="display">Scores &amp; Standings</h1>
+    <div class="tabs" role="tablist" aria-label="Season">
+      <button class="tab" type="button" role="tab" data-season="2027" aria-selected="false">2027 season</button>
+      <button class="tab" type="button" role="tab" data-season="2026" aria-selected="true">2026 final</button>
+    </div>
+  </div>
+</section>
+
+<div id="season-empty" class="wrap" style="padding-top:48px" hidden>
+  <div class="empty">
+    <div>
+      <div class="eyebrow red">2027 Season</div>
+      <div class="display">No games played yet</div>
+      <p>First pitch is Saturday, June 5 at 4:00 PM: Brewers at Chili Dogs. Scores and standings will update here after every game.</p>
+    </div>
+    <a class="btn btn-navy" href="/schedule/">See the 2027 schedule</a>
+  </div>
+</div>
+
+<section class="wrap section" style="padding-top:40px">
+  <div class="cols">
+    <div class="col-main">
+      <div>
+        <div class="section-head" style="margin-bottom:0"><h2 class="display">Standings</h2><span id="stand-note" style="font-size:13px;color:var(--muted)"></span></div>
+        <div class="table-wrap">
+          <table class="stand">
+            <thead><tr><th scope="col" class="team">Team</th><th scope="col">W</th><th scope="col">L</th><th scope="col">PCT</th><th scope="col">GB</th><th scope="col">RF</th><th scope="col">RA</th><th scope="col">DIFF</th></tr></thead>
+            <tbody id="standings"></tbody>
+          </table>
+        </div>
+        <p class="note" id="stand-foot"></p>
+      </div>
+      <div id="playoffs-block">
+        <h2 class="display" style="margin:0;font-size:40px;color:var(--navy)">2026 Playoffs</h2>
+        <div class="champ-banner">
+          <span class="badge"><img src="/assets/img/teams/hot-wings.png" alt="Hot Wings logo"></span>
+          <div><div class="eyebrow">Champions · July 25, 2026</div><div class="display">Hot Wings 3, Yard Dogs 2</div></div>
+        </div>
+        <div class="box" id="playoffs" style="margin-top:14px"></div>
+      </div>
+    </div>
+    <div class="col-side">
+      <h2 class="display" style="margin:0;font-size:40px;color:var(--navy)">Results</h2>
+      <p id="results-note" class="note" style="margin:6px 0 14px"></p>
+      <div id="results" class="stack" style="gap:14px"></div>
+    </div>
+  </div>
+</section>

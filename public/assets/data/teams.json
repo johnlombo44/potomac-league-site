@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Brewers",
+  "slug": "brewers",
+  "logo": "/assets/img/teams/brewers.png"
+ },
+ {
+  "name": "Bunt Cakes",
+  "slug": "bunt-cakes",
+  "logo": "/assets/img/teams/bunt-cakes.png"
+ },
+ {
+  "name": "Chili Dogs",
+  "slug": "chili-dogs",
+  "logo": "/assets/img/teams/chili-dogs.png"
+ },
+ {
+  "name": "Gators",
+  "slug": "gators",
+  "logo": "/assets/img/teams/gators.png"
+ },
+ {
+  "name": "Hot Wings",
+  "slug": "hot-wings",
+  "logo": "/assets/img/teams/hot-wings.png"
+ },
+ {
+  "name": "Rough Riders",
+  "slug": "rough-riders",
+  "logo": "/assets/img/teams/rough-riders.png"
+ },
+ {
+  "name": "Sliders",
+  "slug": "sliders",
+  "logo": "/assets/img/teams/sliders.png"
+ },
+ {
+  "name": "Yard Dogs",
+  "slug": "yard-dogs",
+  "logo": "/assets/img/teams/yard-dogs.png"
+ }
+]
