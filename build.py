@@ -18,6 +18,9 @@ ICONS = {
     "FB": '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg>',
 }
 
+# Contact emails for /contact/. Leave "" to fall back to the current site's contact page.
+EMAILS = {"SCOTT": "", "SPONSOR": "", "LISA": "", "AVA": "", "HOWARD": ""}
+
 SPONSORS = [
     ("Buchanan Wealth Management", "buchanan.png"), ("6-Tool", "6-tool.png"),
     ("Cheers Sports", "cheers-sports.png"), ("Clark Construction", "clark-construction.png"),
@@ -41,7 +44,12 @@ def fill(text):
         for t in teams)
     sponsors = "".join(
         f'<div><img src="/assets/img/sponsors/{f}" alt="{esc(n)}" loading="lazy"></div>' for n, f in SPONSORS)
-    return text.replace("{{TEAM_GRID}}", grid).replace("{{SPONSORS}}", sponsors)
+    text = text.replace("{{TEAM_GRID}}", grid).replace("{{SPONSORS}}", sponsors)
+    for key, addr in EMAILS.items():
+        link = (f'<a class="btn btn-sm btn-navy" href="mailto:{addr}">Email</a>' if addr
+                else '<a class="btn btn-sm btn-outline" href="https://www.potomacleague.org/contact-us.html">Get in touch</a>')
+        text = text.replace("{{EMAIL_%s}}" % key, link)
+    return text
 
 
 def render(meta, body, header, footer):

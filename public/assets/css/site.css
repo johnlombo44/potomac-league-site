@@ -383,3 +383,30 @@ table.team-sched { width: 100%; border-collapse: collapse; font-size: 15px; min-
 .logo-tile { width: 100%; height: 200px; background: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 18px; border-bottom: 4px solid var(--red); }
 .logo-tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
 @media (max-width: 700px) { .prospect-logo { width: 110px; } .status h2 { font-size: 30px; } .prospect-teams { grid-template-columns: repeat(2, minmax(0,1fr)); } .logo-tile { height: 130px; padding: 10px; } .pt { font-size: 14px; } }
+
+/* About, History, Contact */
+.prose p { margin: 0 0 14px; font-size: 17px; line-height: 1.7; color: var(--body); }
+.champs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.champ { display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.champ .badge { width: 80px; height: 80px; padding: 8px; }
+.champ .yr { font-size: 40px; color: var(--red-text); }
+.champ .tm { font-weight: 700; font-size: 18px; color: var(--navy); }
+.champ .note { margin: 2px 0 0; }
+.hub { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.hub a { display: flex; flex-direction: column; gap: 6px; padding: 24px; border: 1px solid var(--line); border-radius: 12px; color: var(--body); }
+.hub a:hover { border-color: var(--navy); text-decoration: none; }
+.hub .display { font-size: 32px; color: var(--navy); }
+.years { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 24px; }
+.year-block { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+.year-block h3 { margin: 0; font-size: 36px; color: var(--navy); }
+table.hist { min-width: 0; }
+.champ-row { background: #fff7e6; }
+.trophy { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: #fff; background: var(--red); border-radius: 4px; padding: 2px 6px; }
+.nologo { width: 30px; height: 30px; border-radius: 50%; background: var(--tint); color: var(--muted); font-size: 11px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.contact-card { border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.contact-card h2 { margin: 6px 0 0; font-size: 22px; color: var(--navy); }
+.contact-card p { margin: 0; color: var(--body); }
+.contact-card .what { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+.contact-card .btn { margin-top: auto; }
+@media (max-width: 700px) { .years { grid-template-columns: 1fr; } }
