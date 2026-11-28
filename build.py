@@ -37,22 +37,14 @@ def fill(text):
         text = text.replace("{{%s}}" % k, v)
     teams = json.loads((OUT / "assets/data/teams.json").read_text())
     grid = "".join(
-        f'<a href="/schedule/?team={t["slug"]}"><span class="badge"><img src="{t["logo"]}" alt="{esc(t["name"])} logo" loading="lazy"></span>{esc(t["name"])}</a>'
+        f'<a href="/teams/{t["slug"]}/"><span class="badge"><img src="{t["logo"]}" alt="{esc(t["name"])} logo" loading="lazy"></span>{esc(t["name"])}</a>'
         for t in teams)
     sponsors = "".join(
         f'<div><img src="/assets/img/sponsors/{f}" alt="{esc(n)}" loading="lazy"></div>' for n, f in SPONSORS)
     return text.replace("{{TEAM_GRID}}", grid).replace("{{SPONSORS}}", sponsors)
 
 
-def main():
-    header = (SRC / "partials/header.html").read_text()
-    footer = (SRC / "partials/footer.html").read_text()
-    urls = []
-    for page in sorted((SRC / "pages").glob("*.html")):
-        raw = page.read_text()
-        m = re.match(r"---\n(.*?)\n---\n(.*)", raw, re.S)
-        meta = dict(line.split(": ", 1) for line in m.group(1).splitlines())
-        body = m.group(2)
+def render(meta, body, header, footer):
         nav = meta.get("nav", "")
         head = header.replace(f'data-nav="{nav}"', f'data-nav="{nav}" aria-current="page"') if nav else header
         path = meta["path"]
@@ -82,7 +74,10 @@ def main():
 {footer}</body>
 </html>
 """
-        html = fill(html)
+        return fill(html)
+
+
+def write(path, html, urls):
         if path.endswith(".html"):
             dest = OUT / path.strip("/")
         else:
@@ -92,6 +87,20 @@ def main():
         if not path.endswith(".html"):
             urls.append(path)
         print("built", dest.relative_to(ROOT))
+
+
+def main():
+    header = (SRC / "partials/header.html").read_text()
+    footer = (SRC / "partials/footer.html").read_text()
+    urls = []
+    for page in sorted((SRC / "pages").glob("*.html")):
+        raw = page.read_text()
+        m = re.match(r"---\n(.*?)\n---\n(.*)", raw, re.S)
+        meta = dict(line.split(": ", 1) for line in m.group(1).splitlines())
+        write(meta["path"], render(meta, m.group(2), header, footer), urls)
+    import teams as team_pages
+    for meta, body in team_pages.pages(OUT):
+        write(meta["path"], render(meta, body, header, footer), urls)
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
