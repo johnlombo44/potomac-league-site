@@ -22,7 +22,7 @@ ICONS = {
 INFO = "info@potomacleague.com"
 EMAILS = {  # address, optionally with ?subject= so mail to info@ arrives labelled
     "SCOTT": INFO + "?subject=League%20office",
-    "SPONSOR": INFO + "?subject=Sponsorship",
+    "SPONSORSHIP": INFO + "?subject=Sponsorship",
     "ACCOUNTING": INFO + "?subject=Accounting",
 }
 
@@ -54,6 +54,9 @@ def fill(text):
         link = (f'<a class="btn btn-sm btn-navy" href="mailto:{addr}">Email</a>' if addr
                 else '<a class="btn btn-sm btn-outline" href="https://www.potomacleague.org/contact-us.html">Get in touch</a>')
         text = text.replace("{{EMAIL_%s}}" % key, link)
+        label = key.title()
+        text = text.replace("{{EMAIL_%s_LABELED}}" % key,
+                            f'<a class="btn btn-sm btn-navy" href="mailto:{addr}">Email: {label}</a>' if addr else link)
     return text
 
 

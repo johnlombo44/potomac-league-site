@@ -439,3 +439,5 @@ table.hist { min-width: 0; }
 
 .contacts.two-up { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
 @media (max-width: 700px) { .contacts.two-up { grid-template-columns: 1fr; } }
+.contact-card .btn-row { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+.contact-card .btn-row .btn { margin-top: 0; }
