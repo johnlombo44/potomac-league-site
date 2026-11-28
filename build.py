@@ -19,7 +19,14 @@ ICONS = {
 }
 
 # Contact emails for /contact/. Leave "" to fall back to the current site's contact page.
-EMAILS = {"SCOTT": "", "LISA": "", "AVA": "", "HOWARD": ""}
+INFO = "info@potomacleague.com"
+EMAILS = {  # address, optionally with ?subject= so mail to info@ arrives labelled
+    "SCOTT": INFO + "?subject=League%20office",
+    "SPONSOR": INFO + "?subject=Sponsorship",
+    "ACCOUNTING": INFO + "?subject=Accounting",
+    "AVA": INFO + "?subject=Marketing%20and%20communications",
+    "HOWARD": INFO + "?subject=Capital%20One%20Park%20operations",
+}
 
 SPONSORS = [
     ("Buchanan Wealth Management", "buchanan.png"), ("6-Tool", "6-tool.png"),
