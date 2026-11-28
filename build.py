@@ -22,8 +22,7 @@ ICONS = {
 INFO = "info@potomacleague.com"
 EMAILS = {  # address, optionally with ?subject= so mail to info@ arrives labelled
     "SCOTT": INFO + "?subject=League%20office",
-    "SPONSORSHIP": INFO + "?subject=Sponsorship",
-    "ACCOUNTING": INFO + "?subject=Accounting",
+    "LISA": INFO + "?subject=Sponsorship%20and%20accounting",
 }
 
 SPONSORS = [
