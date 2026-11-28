@@ -19,7 +19,7 @@ ICONS = {
 }
 
 # Contact emails for /contact/. Leave "" to fall back to the current site's contact page.
-EMAILS = {"SCOTT": "", "SPONSOR": "", "LISA": "", "AVA": "", "HOWARD": ""}
+EMAILS = {"SCOTT": "", "LISA": "", "AVA": "", "HOWARD": ""}
 
 SPONSORS = [
     ("Buchanan Wealth Management", "buchanan.png"), ("6-Tool", "6-tool.png"),
