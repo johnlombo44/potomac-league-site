@@ -372,3 +372,14 @@ table.team-sched { width: 100%; border-collapse: collapse; font-size: 15px; min-
 .gallery img { width: 100%; height: 240px; object-fit: cover; border-radius: 8px; }
 .gallery .wide { grid-column: span 3; height: 360px; }
 @media (max-width: 700px) { .gallery { grid-template-columns: repeat(2, minmax(0,1fr)); } .gallery .wide { grid-column: span 2; height: 200px; } .gallery img { height: 140px; } }
+
+/* Prospect League */
+.prospect-logo { width: 170px; height: auto; border-radius: 12px; background: #fff; padding: 8px; }
+.status { border: 1px solid var(--line); border-left: 6px solid var(--red); border-radius: 10px; padding: 26px 28px; }
+.status h2 { margin: 6px 0 0; font-size: 40px; color: var(--navy); }
+.status p { margin: 10px 0 0; color: var(--body); max-width: 760px; }
+.prospect-teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.pt { display: flex; flex-direction: column; align-items: center; gap: 12px; color: #fff; font-weight: 700; font-size: 17px; text-align: center; }
+.logo-tile { width: 100%; height: 200px; background: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 18px; border-bottom: 4px solid var(--red); }
+.logo-tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
+@media (max-width: 700px) { .prospect-logo { width: 110px; } .status h2 { font-size: 30px; } .prospect-teams { grid-template-columns: repeat(2, minmax(0,1fr)); } .logo-tile { height: 130px; padding: 10px; } .pt { font-size: 14px; } }
