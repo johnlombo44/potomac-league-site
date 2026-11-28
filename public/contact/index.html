@@ -75,11 +75,47 @@
   </div>
 </section>
 <section class="wrap section" style="padding-top:0">
-  <div class="rule-card">
-    <h3>Visiting the ballpark?</h3>
-    <p>Capital One Park, 1600 Scotts Crossing Road, Tysons, VA 22102. Directions, parking and tickets are on <a href="/ballpark/">The Ballpark</a> page.</p>
+  <div class="rule-card visit-card">
+    <div>
+      <h3>Visiting the ballpark?</h3>
+      <p>Capital One Park, 1600 Scotts Crossing Road, Tysons, VA 22102.</p>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-sm btn-navy" data-open-dialog="visit-dialog">Directions &amp; parking</button>
+      <a class="btn btn-sm btn-outline" href="/ballpark/">The Ballpark page</a>
+    </div>
   </div>
 </section>
+
+<dialog id="visit-dialog" class="modal" aria-labelledby="visit-title">
+  <div class="modal-head">
+    <div>
+      <div class="eyebrow red">Capital One Park</div>
+      <h2 id="visit-title" class="display">Directions &amp; parking</h2>
+    </div>
+    <button type="button" class="modal-close" data-close-dialog aria-label="Close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="modal-body">
+    <p class="addr"><strong>1600 Scotts Crossing Road, Tysons, VA 22102</strong></p>
+    <h3>Directions</h3>
+    <ul class="check-list">
+      <li><strong>Via I-495:</strong> take Route 123 (Dolley Madison Blvd.) eastbound. At the second light, get in the left-turn lane for Scotts Crossing Road. The ballpark is the first right.</li>
+      <li><strong>From the west on Route 123:</strong> pass under I-495 and turn left at Scotts Crossing Road. The ballpark is the first right.</li>
+      <li><strong>From the east on Route 123:</strong> pass under the Metro rail line and turn right at Scotts Crossing Road. The ballpark is the first right.</li>
+    </ul>
+    <h3>Parking</h3>
+    <ul class="check-list">
+      <li>Park in the garage across the street from Wegmans, underneath the pickleball courts.</li>
+      <li><strong>If the lot is full:</strong> continue on Scotts Crossing Road to the second light (Capital One Drive), turn left, and use any public parking lot.</li>
+    </ul>
+  </div>
+  <div class="modal-foot">
+    <a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&amp;destination=1600+Scotts+Crossing+Road+Tysons+VA+22102">Open in Maps</a>
+    <button type="button" class="btn btn-outline" data-close-dialog>Close</button>
+  </div>
+</dialog>
 </main>
 <footer class="site-footer">
   <div class="wrap top">

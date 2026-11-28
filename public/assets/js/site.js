@@ -13,6 +13,15 @@
     });
   }
 
+  // ---- Dialogs ----
+  document.querySelectorAll('[data-open-dialog]').forEach(function (btn) {
+    var dlg = document.getElementById(btn.getAttribute('data-open-dialog'));
+    if (!dlg || typeof dlg.showModal !== 'function') return;
+    btn.addEventListener('click', function () { dlg.showModal(); });
+    dlg.querySelectorAll('[data-close-dialog]').forEach(function (c) { c.addEventListener('click', function () { dlg.close(); btn.focus(); }); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  });
+
   // ---- Footer year ----
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = String(Math.max(2027, new Date().getFullYear()));

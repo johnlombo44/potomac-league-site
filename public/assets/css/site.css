@@ -441,3 +441,18 @@ table.hist { min-width: 0; }
 @media (max-width: 700px) { .contacts.two-up { grid-template-columns: 1fr; } }
 .contact-card .btn-row { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
 .contact-card .btn-row .btn { margin-top: 0; }
+
+/* Dialog (directions & parking) */
+.visit-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.visit-card h3 { margin: 0 0 6px; }
+.visit-card .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.modal { width: min(640px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: none; border-radius: 14px; box-shadow: 0 24px 60px rgba(20,20,61,.35); color: var(--ink); overflow: auto; }
+.modal::backdrop { background: rgba(20,20,61,.6); }
+.modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 24px 24px 12px; border-top: 5px solid var(--red); }
+.modal-head h2 { margin: 4px 0 0; font-size: 36px; color: var(--navy); }
+.modal-close { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex: none; }
+.modal-body { padding: 4px 24px 8px; }
+.modal-body h3 { margin: 18px 0 10px; font-family: var(--display); font-size: 22px; text-transform: uppercase; color: var(--navy); }
+.modal-body .addr { margin: 0; color: var(--body); }
+.modal-foot { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px 24px 24px; border-top: 1px solid var(--line-soft); margin-top: 12px; }
+@media (max-width: 700px) { .modal-head h2 { font-size: 28px; } .modal-foot .btn { flex: 1 1 auto; } }
