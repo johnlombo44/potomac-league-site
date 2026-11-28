@@ -436,3 +436,6 @@ table.hist { min-width: 0; }
 .memoriam .tagline { margin-top: 14px; font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; text-transform: uppercase; color: var(--sky); }
 .memoriam .tagline + .role { margin-top: 4px; color: #dcdce6; font-size: 14px; }
 @media (max-width: 700px) { .memoriam .tagline { font-size: 24px; } }
+
+.contacts.two-up { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+@media (max-width: 700px) { .contacts.two-up { grid-template-columns: 1fr; } }

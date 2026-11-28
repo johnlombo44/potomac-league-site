@@ -24,8 +24,6 @@ EMAILS = {  # address, optionally with ?subject= so mail to info@ arrives labell
     "SCOTT": INFO + "?subject=League%20office",
     "SPONSOR": INFO + "?subject=Sponsorship",
     "ACCOUNTING": INFO + "?subject=Accounting",
-    "AVA": INFO + "?subject=Marketing%20and%20communications",
-    "HOWARD": INFO + "?subject=Capital%20One%20Park%20operations",
 }
 
 SPONSORS = [
