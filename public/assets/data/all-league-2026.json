@@ -1,53 +1,237 @@
 {
-  "season": 2026,
-  "title": "2026 All-Potomac League",
-  "note": "Names checked against 2026 team rosters. Colleges are from the team roster pages.",
-  "teams": [
-    {"team": "Hot Wings", "players": [
-      {"name": "CJ Kemmerer", "college": "Ferrum College"},
-      {"name": "Banks Holman", "college": "Denison University"},
-      {"name": "Alex Caywood", "college": "Washington and Lee University"},
-      {"name": "Ryan Hartle", "college": "North Central Texas College"},
-      {"name": "Campbell Short", "college": "Ferrum College"},
-      {"name": "Jackson Freeman", "college": "Montgomery College"},
-      {"name": "Matt Schaeb", "college": "Christopher Newport University"}]},
-    {"team": "Yard Dogs", "players": [
-      {"name": "Bronson Shaikh", "college": "Methodist University"},
-      {"name": "Shane Howie", "college": "Marymount University"},
-      {"name": "Jorge Sandoval", "college": "Bridgewater College"},
-      {"name": "Alex Shelkin", "college": "Christopher Newport University"},
-      {"name": "Alec Jones", "college": "Roanoke College"},
-      {"name": "Calin Burns", "college": ""}]},
-    {"team": "Chili Dogs", "players": [
-      {"name": "Niko Papathanasiou", "college": "Ferrum College"},
-      {"name": "Trevor Harris", "college": "Eastern University"},
-      {"name": "Tyler Katz", "college": "Salisbury University"},
-      {"name": "Eli Laughman", "college": "University of Lynchburg"},
-      {"name": "Ben Warner", "college": "Northampton Community College"},
-      {"name": "Ben Florkowski", "college": "Eastern Mennonite University"}]},
-    {"team": "Bunt Cakes", "players": [
-      {"name": "Dom Tilden", "college": ""},
-      {"name": "JW Riggins", "college": "Georgetown University"},
-      {"name": "Reid Turner", "college": "Shenandoah University"},
-      {"name": "Luke Cardman", "college": ""},
-      {"name": "Dylan Waits", "college": "Washington and Lee University"}]},
-    {"team": "Brewers", "players": [
-      {"name": "Aaron Ritenour", "college": "East Tennessee State University"},
-      {"name": "Christian Carver", "college": "Shenandoah University"},
-      {"name": "Kyle Ausgotharp", "college": "Shippensburg University"},
-      {"name": "Sam Chase", "college": "Washington and Lee University"}]},
-    {"team": "Rough Riders", "players": [
-      {"name": "Jett Bristow", "college": "Randolph-Macon College"},
-      {"name": "Caleb Hawton-Henley", "college": "Randolph-Macon College"},
-      {"name": "Colin Francis", "college": "Shenandoah University"},
-      {"name": "Nico Chambers", "college": "University of Mary Washington"}]},
-    {"team": "Sliders", "players": [
-      {"name": "CJ Chatterton", "college": "Randolph-Macon College"},
-      {"name": "John McMurray", "college": "Macalester College"},
-      {"name": "Will Tighe", "college": "Shenandoah University"}]},
-    {"team": "Gators", "players": [
-      {"name": "Aiden Gallagher", "college": "James Madison University"},
-      {"name": "Thomas Antonio", "college": "Hagerstown Community College"},
-      {"name": "Will Emerson", "college": "Roanoke College"}]}
-  ]
+ "season": 2026,
+ "title": "2026 All-Potomac League",
+ "note": "Names checked against 2026 team rosters. Colleges are from the team roster pages.",
+ "teams": [
+  {
+   "team": "Hot Wings",
+   "players": [
+    {
+     "name": "CJ Kemmerer",
+     "college": "Ferrum College",
+     "pos": "SS/3B"
+    },
+    {
+     "name": "Banks Holman",
+     "college": "Denison University",
+     "pos": "CF"
+    },
+    {
+     "name": "Alex Caywood",
+     "college": "Washington and Lee University",
+     "pos": "SS/3B"
+    },
+    {
+     "name": "Ryan Hartle",
+     "college": "North Central Texas College",
+     "pos": "P"
+    },
+    {
+     "name": "Campbell Short",
+     "college": "Ferrum College",
+     "pos": "P"
+    },
+    {
+     "name": "Jackson Freeman",
+     "college": "Montgomery College",
+     "pos": "3B/C"
+    },
+    {
+     "name": "Matt Schaeb",
+     "college": "Christopher Newport University",
+     "pos": "2B/3B"
+    }
+   ]
+  },
+  {
+   "team": "Yard Dogs",
+   "players": [
+    {
+     "name": "Bronson Shaikh",
+     "college": "Methodist University",
+     "pos": "LF"
+    },
+    {
+     "name": "Shane Howie",
+     "college": "Marymount University",
+     "pos": "SS"
+    },
+    {
+     "name": "Jorge Sandoval",
+     "college": "Bridgewater College",
+     "pos": "P"
+    },
+    {
+     "name": "Alex Shelkin",
+     "college": "Christopher Newport University",
+     "pos": "P"
+    },
+    {
+     "name": "Alec Jones",
+     "college": "Roanoke College",
+     "pos": "2B/UT"
+    },
+    {
+     "name": "Calin Burns",
+     "college": "",
+     "pos": "P"
+    }
+   ]
+  },
+  {
+   "team": "Chili Dogs",
+   "players": [
+    {
+     "name": "Niko Papathanasiou",
+     "college": "Ferrum College",
+     "pos": "1B"
+    },
+    {
+     "name": "Trevor Harris",
+     "college": "Eastern University",
+     "pos": "CF"
+    },
+    {
+     "name": "Tyler Katz",
+     "college": "Salisbury University",
+     "pos": "P"
+    },
+    {
+     "name": "Eli Laughman",
+     "college": "University of Lynchburg",
+     "pos": "P"
+    },
+    {
+     "name": "Ben Warner",
+     "college": "Northampton Community College",
+     "pos": "P"
+    },
+    {
+     "name": "Ben Florkowski",
+     "college": "Eastern Mennonite University",
+     "pos": "SS"
+    }
+   ]
+  },
+  {
+   "team": "Bunt Cakes",
+   "players": [
+    {
+     "name": "Dom Tilden",
+     "college": "",
+     "pos": "SS"
+    },
+    {
+     "name": "JW Riggins",
+     "college": "Georgetown University",
+     "pos": "OF/P"
+    },
+    {
+     "name": "Reid Turner",
+     "college": "Shenandoah University",
+     "pos": "C"
+    },
+    {
+     "name": "Luke Cardman",
+     "college": "",
+     "pos": "P"
+    },
+    {
+     "name": "Dylan Waits",
+     "college": "Washington and Lee University",
+     "pos": "SS/2B"
+    }
+   ]
+  },
+  {
+   "team": "Brewers",
+   "players": [
+    {
+     "name": "Aaron Ritenour",
+     "college": "East Tennessee State University",
+     "pos": "LF"
+    },
+    {
+     "name": "Christian Carver",
+     "college": "Shenandoah University",
+     "pos": "SS"
+    },
+    {
+     "name": "Kyle Ausgotharp",
+     "college": "Shippensburg University",
+     "pos": "OF/1B"
+    },
+    {
+     "name": "Sam Chase",
+     "college": "Washington and Lee University",
+     "pos": "RF"
+    }
+   ]
+  },
+  {
+   "team": "Rough Riders",
+   "players": [
+    {
+     "name": "Jett Bristow",
+     "college": "Randolph-Macon College",
+     "pos": "LF"
+    },
+    {
+     "name": "Caleb Hawton-Henley",
+     "college": "Randolph-Macon College",
+     "pos": "CF"
+    },
+    {
+     "name": "Colin Francis",
+     "college": "Shenandoah University",
+     "pos": "1B/3B"
+    },
+    {
+     "name": "Nico Chambers",
+     "college": "University of Mary Washington",
+     "pos": "3B/UT"
+    }
+   ]
+  },
+  {
+   "team": "Sliders",
+   "players": [
+    {
+     "name": "CJ Chatterton",
+     "college": "Randolph-Macon College",
+     "pos": "SS"
+    },
+    {
+     "name": "John McMurray",
+     "college": "Macalester College",
+     "pos": "CF"
+    },
+    {
+     "name": "Will Tighe",
+     "college": "Shenandoah University",
+     "pos": "C"
+    }
+   ]
+  },
+  {
+   "team": "Gators",
+   "players": [
+    {
+     "name": "Aiden Gallagher",
+     "college": "James Madison University",
+     "pos": "C/P"
+    },
+    {
+     "name": "Thomas Antonio",
+     "college": "Hagerstown Community College",
+     "pos": "1B"
+    },
+    {
+     "name": "Will Emerson",
+     "college": "Roanoke College",
+     "pos": "P"
+    }
+   ]
+  }
+ ]
 }

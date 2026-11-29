@@ -477,6 +477,7 @@ table.hist { min-width: 0; }
 .honoree { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--tint); border-radius: 10px; }
 .honoree .pn { display: block; font-weight: 700; color: var(--ink); }
 .honoree .pc { display: block; font-size: 13px; color: var(--muted); }
+.honoree .ppos { font-weight: 700; color: var(--red); letter-spacing: .3px; }
 .cbadge { width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 2px solid var(--navy); color: var(--navy); display: inline-flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; font-size: 13px; letter-spacing: .3px; flex: none; overflow: hidden; }
 .cbadge img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
 .cbadge.logo { border-color: var(--line); }

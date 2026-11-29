@@ -105,7 +105,7 @@ def pages(out):
         if picks:
             honors_html = ('<div class="team-honors"><div class="eyebrow red">2026 All-Potomac League</div>'
                            f'<h3 class="display">{len(picks)} {"selection" if len(picks) == 1 else "selections"}</h3><ul class="honorees compact">'
-                           + "".join(f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span><span class="pc">{esc(p["college"]) if p["college"] else "&nbsp;"}</span></span></li>' for p in picks)
+                           + "".join(f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span><span class="pc">{sub_line(p)}</span></span></li>' for p in picks)
                            + '</ul><a href="/all-league/">Full All-Potomac League team →</a></div>')
         prev_t, next_t = teams[i - 1], teams[(i + 1) % len(teams)]
         body = f'''<section class="team-hero">
@@ -179,6 +179,15 @@ COLLEGE_LOGOS = {
 }
 
 
+def sub_line(p):
+    bits = []
+    if p.get("pos"):
+        bits.append(f'<span class="ppos">{esc(p["pos"])}</span>')
+    if p.get("college"):
+        bits.append(esc(p["college"]))
+    return " · ".join(bits) or "&nbsp;"
+
+
 def college_badge(college):
     if not college:
         return '<span class="cbadge empty" aria-hidden="true">–</span>'
@@ -198,7 +207,7 @@ def all_league(out):
         info = teams[t["team"]]
         cards = "".join(
             f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span>'
-            f'<span class="pc">{esc(p["college"]) if p["college"] else "&nbsp;"}</span></span></li>' for p in t["players"])
+            f'<span class="pc">{sub_line(p)}</span></span></li>' for p in t["players"])
         blocks.append(
             f'<section class="al-team" id="{info["slug"]}"><div class="al-head"><span class="badge"><img src="{info["logo"]}" alt=""></span>'
             f'<h2 class="display"><a href="/teams/{info["slug"]}/">{esc(t["team"])}</a></h2><span class="al-count">{len(t["players"])} selections</span></div>'
