@@ -176,6 +176,19 @@ COLLEGE_LOGOS = {
     "Georgetown University": "georgetown.png",
     "Hagerstown Community College": "hagerstown.png",
     "James Madison University": "jmu.png",
+    "Macalester College": "macalester.png",
+    "Marymount University": "marymount.png",
+    "Montgomery College": "montgomery.png",
+    "North Central Texas College": "nctc.png",
+    "Northampton Community College": "northampton.png",
+    "Randolph-Macon College": "randolph-macon.png",
+    "Roanoke College": "roanoke.png",
+    "Salisbury University": "salisbury.png",
+    "Shenandoah University": "shenandoah.png",
+    "Shippensburg University": "shippensburg.png",
+    "University of Lynchburg": "lynchburg.png",
+    "University of Mary Washington": "mary-washington.png",
+    "Washington and Lee University": "wl.png",
 }
 
 
