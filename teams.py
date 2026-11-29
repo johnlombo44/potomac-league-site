@@ -164,7 +164,19 @@ COLLEGE_ABBR = {
     "Hagerstown Community College": "HCC",
 }
 # Optional college logo files in public/assets/img/colleges/<file>; badge falls back to the abbreviation.
-COLLEGE_LOGOS = {}
+COLLEGE_LOGOS = {
+    "Bridgewater College": "bridgewater.png",
+    "Catholic University": "catholic.png",
+    "Christopher Newport University": "cnu.png",
+    "Denison University": "denison.png",
+    "East Tennessee State University": "etsu.png",
+    "Eastern Mennonite University": "eastern-mennonite.png",
+    "Eastern University": "eastern.png",
+    "Ferrum College": "ferrum.png",
+    "Georgetown University": "georgetown.png",
+    "Hagerstown Community College": "hagerstown.png",
+    "James Madison University": "jmu.png",
+}
 
 
 def college_badge(college):
@@ -172,7 +184,7 @@ def college_badge(college):
         return '<span class="cbadge empty" aria-hidden="true">–</span>'
     logo = COLLEGE_LOGOS.get(college)
     if logo:
-        return f'<span class="cbadge"><img src="/assets/img/colleges/{logo}" alt=""></span>'
+        return f'<span class="cbadge logo"><img src="/assets/img/colleges/{logo}" alt="{esc(college)} logo"></span>'
     return f'<span class="cbadge" aria-hidden="true">{esc(COLLEGE_ABBR.get(college, college[:3].upper()))}</span>'
 
 
