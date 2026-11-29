@@ -41,6 +41,7 @@ def pages(out):
     games = json.loads((data / "schedule-2027.json").read_text())["games"]
     s26 = json.loads((data / "season-2026.json").read_text())
     stand = {r["team"]: r for r in s26["standings"]}
+    al = {t["team"]: t["players"] for t in json.loads((data / "all-league-2026.json").read_text())["teams"]}
     by_name = {t["name"]: t for t in teams}
 
     # ---- index ----
@@ -63,6 +64,7 @@ def pages(out):
 </section>
 <section class="wrap section">
   <div class="team-cards">{"".join(cards)}</div>
+  <a class="al-promo" href="/all-league/"><span class="eyebrow" style="color:var(--sky)">2026 Honors</span><span class="display">All-Potomac League</span><span>See the 38 players selected →</span></a>
 </section>
 '''
     yield ({"title": "Teams · Potomac League", "path": "/teams/", "nav": "teams",
@@ -98,6 +100,13 @@ def pages(out):
                            '<div class="display">Coming after the draft</div>'
                            f'<p>The {esc(name)} roster will be posted here after the 2027 Player Draft.</p></div>'
                            '<a class="btn btn-navy" href="/players/">Register to play</a></div>')
+        picks = al.get(name, [])
+        honors_html = ""
+        if picks:
+            honors_html = ('<div class="team-honors"><div class="eyebrow red">2026 All-Potomac League</div>'
+                           f'<h3 class="display">{len(picks)} {"selection" if len(picks) == 1 else "selections"}</h3><ul class="honorees compact">'
+                           + "".join(f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span><span class="pc">{esc(p["college"]) if p["college"] else "&nbsp;"}</span></span></li>' for p in picks)
+                           + '</ul><a href="/all-league/">Full All-Potomac League team →</a></div>')
         prev_t, next_t = teams[i - 1], teams[(i + 1) % len(teams)]
         body = f'''<section class="team-hero">
   <div class="wrap">
@@ -128,6 +137,7 @@ def pages(out):
     <div class="col-side">
       <h2 class="display" style="margin:0 0 16px;font-size:40px;color:var(--navy)">Roster</h2>
       {roster_html}
+      {honors_html}
     </div>
   </div>
   <nav class="team-nav" aria-label="Other teams">
@@ -139,3 +149,65 @@ def pages(out):
 '''
         yield ({"title": f"{name} · Potomac League", "path": f"/teams/{slug}/", "nav": "teams",
                 "description": f"The {name} of the Potomac League: 2027 schedule, head coach and roster. Every game at Capital One Park in Tysons, VA."}, body)
+
+
+# ---- All-Potomac League honors ----
+COLLEGE_ABBR = {
+    "Ferrum College": "FER", "Denison University": "DEN", "Washington and Lee University": "W&L",
+    "North Central Texas College": "NCTC", "Montgomery College": "MC", "Christopher Newport University": "CNU",
+    "Methodist University": "MU", "Marymount University": "MAR", "Bridgewater College": "BC",
+    "Roanoke College": "ROA", "Eastern University": "EU", "Salisbury University": "SAL",
+    "University of Lynchburg": "LYN", "Northampton Community College": "NCC", "Eastern Mennonite University": "EMU",
+    "Georgetown University": "GU", "Shenandoah University": "SHEN", "Catholic University": "CUA",
+    "East Tennessee State University": "ETSU", "Shippensburg University": "SHIP", "Randolph-Macon College": "R-MC",
+    "University of Mary Washington": "UMW", "Macalester College": "MAC", "James Madison University": "JMU",
+    "Hagerstown Community College": "HCC",
+}
+# Optional college logo files in public/assets/img/colleges/<file>; badge falls back to the abbreviation.
+COLLEGE_LOGOS = {}
+
+
+def college_badge(college):
+    if not college:
+        return '<span class="cbadge empty" aria-hidden="true">–</span>'
+    logo = COLLEGE_LOGOS.get(college)
+    if logo:
+        return f'<span class="cbadge"><img src="/assets/img/colleges/{logo}" alt=""></span>'
+    return f'<span class="cbadge" aria-hidden="true">{esc(COLLEGE_ABBR.get(college, college[:3].upper()))}</span>'
+
+
+def all_league(out):
+    data = json.loads((out / "assets/data/all-league-2026.json").read_text())
+    teams = {t["name"]: t for t in json.loads((out / "assets/data/teams.json").read_text())}
+    total = sum(len(t["players"]) for t in data["teams"])
+    colleges = {p["college"] for t in data["teams"] for p in t["players"] if p["college"]}
+    blocks = []
+    for t in data["teams"]:
+        info = teams[t["team"]]
+        cards = "".join(
+            f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span>'
+            f'<span class="pc">{esc(p["college"]) if p["college"] else "&nbsp;"}</span></span></li>' for p in t["players"])
+        blocks.append(
+            f'<section class="al-team" id="{info["slug"]}"><div class="al-head"><span class="badge"><img src="{info["logo"]}" alt=""></span>'
+            f'<h2 class="display"><a href="/teams/{info["slug"]}/">{esc(t["team"])}</a></h2><span class="al-count">{len(t["players"])} selections</span></div>'
+            f'<ul class="honorees">{cards}</ul></section>')
+    body = f'''<section class="al-hero">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/teams/">Teams</a> <span aria-hidden="true">›</span> All-Potomac League</nav>
+    <div class="eyebrow" style="color:var(--sky);margin-top:14px">2026 Honors</div>
+    <h1 class="display">All-Potomac League</h1>
+    <p>Congratulations to the {total} players selected to the 2026 All-Potomac League team, recognizing the best performers across all eight clubs this summer at Capital One Park.</p>
+    <div class="al-stats"><div><b class="display">{total}</b><span>players honored</span></div><div><b class="display">8</b><span>teams represented</span></div><div><b class="display">{len(colleges)}</b><span>colleges represented</span></div></div>
+  </div>
+</section>
+<nav class="jump wrap" aria-label="Teams">{"".join(f'<a href="#{teams[t["team"]]["slug"]}">{esc(t["team"])}</a>' for t in data["teams"])}</nav>
+<div class="wrap section al-grid">{"".join(blocks)}</div>
+<section class="wrap section" style="padding-top:0">
+  <div class="cta-panel">
+    <div><div class="eyebrow" style="color:var(--sky)">Your summer starts here</div><h2 class="display" style="font-size:36px">Play in the Potomac League</h2><p>2027 registration is open for college players.</p></div>
+    <a class="btn btn-white" href="/players/">Player information</a>
+  </div>
+</section>
+'''
+    yield ({"title": "2026 All-Potomac League · Potomac League", "path": "/all-league/", "nav": "teams",
+            "description": f"The {total} players selected to the 2026 All-Potomac League team, by team and college."}, body)

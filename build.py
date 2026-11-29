@@ -114,7 +114,7 @@ def main():
         meta = dict(line.split(": ", 1) for line in m.group(1).splitlines())
         write(meta["path"], render(meta, m.group(2), header, footer), urls)
     import teams as team_pages
-    for meta, body in team_pages.pages(OUT):
+    for meta, body in list(team_pages.pages(OUT)) + list(team_pages.all_league(OUT)):
         write(meta["path"], render(meta, body, header, footer), urls)
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
