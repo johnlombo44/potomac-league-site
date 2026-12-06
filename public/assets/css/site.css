@@ -496,3 +496,15 @@ table.hist { min-width: 0; }
 .al-spot h2 { margin: 6px 0 0; font-size: 44px; }
 .al-spot p { margin: 8px 0 0; color: #dcdce6; max-width: 640px; }
 @media (max-width: 700px) { .al-hero h1 { font-size: 48px; } .al-grid { grid-template-columns: 1fr; } .al-spot { padding: 22px 20px; } .al-spot h2 { font-size: 30px; } .al-spot .btn { width: 100%; } .al-stats b { font-size: 34px; } }
+
+/* Parking map */
+.parking-map { position: relative; display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 14px; }
+.parking-map img { display: block; width: 100%; height: auto; }
+.parking-zoom { position: absolute; right: 8px; bottom: 8px; background: rgba(20,20,61,.85); color: #fff; font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 999px; }
+.parking-legend { list-style: none; margin: 0 0 10px; padding: 0; }
+.parking-legend li { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 8px; line-height: 1.4; }
+.parking-legend .star { font-size: 20px; line-height: 1; width: 22px; text-align: center; flex: none; }
+.parking-legend .s1 { color: #f07c22; }
+.parking-legend .s2 { color: #e0389a; }
+.parking-legend .dash { flex: none; width: 22px; height: 0; border-top: 3px dashed #f07c22; margin-top: 10px; }
+.parking-note { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
