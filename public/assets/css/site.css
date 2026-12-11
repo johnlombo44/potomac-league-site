@@ -508,3 +508,13 @@ table.hist { min-width: 0; }
 .parking-legend .s2 { color: #e0389a; }
 .parking-legend .dash { flex: none; width: 22px; height: 0; border-top: 3px dashed #f07c22; margin-top: 10px; }
 .parking-note { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
+
+/* Camp director contact */
+.camp-contact .camp-role { font-weight: 600; color: #fff; margin: 4px 0 10px; }
+.camp-lines { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.camp-lines li { display: flex; gap: 10px; align-items: baseline; }
+.camp-lines span { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--sky); }
+.camp-lines a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.camp-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.btn-outline-white { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.75); }
+.btn-outline-white:hover { background: rgba(255,255,255,.12); }
