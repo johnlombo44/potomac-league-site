@@ -529,3 +529,5 @@ table.hist { min-width: 0; }
 /* Season tabs: fit five on phones */
 @media (max-width: 520px) { .tab { padding: 0 6px; flex: 1 1 0; min-width: 0; font-size: 14px; } }
 .score-row .nologo { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--line); color: var(--navy); font-size: 11px; font-weight: 700; flex: none; }
+
+.read-more { display: inline-block; margin-top: 10px; font-weight: 700; color: var(--red); font-size: 14px; }
