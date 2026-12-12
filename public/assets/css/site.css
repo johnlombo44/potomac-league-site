@@ -523,3 +523,5 @@ table.hist { min-width: 0; }
 .teamup-frame { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .teamup-frame iframe { display: block; width: 100%; height: 760px; border: 0; }
 @media (max-width: 700px) { .teamup-frame iframe { height: 620px; } }
+
+.stats-links { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
