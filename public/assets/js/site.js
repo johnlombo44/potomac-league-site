@@ -112,62 +112,93 @@
   var standEl = document.getElementById('standings');
   if (standEl) {
     var TEAMS = ['Brewers', 'Bunt Cakes', 'Chili Dogs', 'Gators', 'Hot Wings', 'Rough Riders', 'Sliders', 'Yard Dogs'];
+    var SEASONS = ['2027', '2026', '2025', '2024', '2023'];
+    var MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
     var tabs = document.querySelectorAll('.tab[data-season]');
-    var season2026 = null;
-    var initial = new URLSearchParams(location.search).get('season') === '2027' ? '2027' : '2026';
+    var cache = {};
+    var q = new URLSearchParams(location.search).get('season');
+    var initial = SEASONS.indexOf(q) >= 0 ? q : '2026';
 
+    function mark(name) {
+      if (TEAMS.indexOf(name) >= 0) return '<img src="' + logo(name) + '" alt="">';
+      var ini = name.split(' ').map(function (w) { return w[0]; }).join('').slice(0, 2).toUpperCase();
+      return '<span class="nologo" aria-hidden="true">' + esc(ini) + '</span>';
+    }
     function scoreRow(g, tag) {
       var hw = g.homeScore > g.awayScore;
-      var side = function (name, sc, win) { return '<span class="side' + (win ? ' win' : '') + '"><img src="' + logo(name) + '" alt=""><span class="n">' + esc(name) + '</span><span class="sc">' + sc + '</span></span>'; };
+      var side = function (name, sc, win) { return '<span class="side' + (win ? ' win' : '') + '">' + mark(name) + '<span class="n">' + esc(name) + '</span><span class="sc">' + sc + '</span></span>'; };
       return '<div class="score-row">' + side(g.away, g.awayScore, !hw) + '<span class="at">at</span>' + side(g.home, g.homeScore, hw) + (tag ? '<span class="tag">' + tag + '</span>' : '') + '</div>';
     }
+    function longDate(iso) { var d = parseDate(iso); return MONTHS_LONG[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear(); }
 
-    function show(season) {
-      tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.season === season ? 'true' : 'false'); });
-      var url = new URL(location.href); url.searchParams.set('season', season); history.replaceState(null, '', url);
-      var is26 = season === '2026';
-      document.getElementById('season-empty').hidden = is26;
-      document.getElementById('playoffs-block').hidden = !is26;
+    function render(season, data) {
       var rows = '';
-      if (is26 && season2026) {
-        var s = season2026.standings, top = s[0];
+      document.getElementById('season-empty').hidden = !!data;
+      document.getElementById('playoffs-block').hidden = !(data && data.playoffs && data.playoffs.length);
+      var statsBtn = document.getElementById('season-stats');
+      if (data) {
+        var s = data.standings, top = s[0];
         s.forEach(function (r) {
           var gb = ((top.w - r.w) + (r.l - top.l)) / 2;
           var diffCls = r.diff > 0 ? 'pos' : r.diff < 0 ? 'neg' : '';
-          rows += '<tr><th scope="row" class="team"><span><span class="seed">' + r.seed + '</span><img src="' + logo(r.team) + '" alt="">' + esc(r.team) + '</span></th><td>' + r.w + '</td><td>' + r.l + '</td><td>' + r.pct + '</td><td>' + (gb === 0 ? '–' : gb) + '</td><td>' + r.rf + '</td><td>' + r.ra + '</td><td class="' + diffCls + '">' + (r.diff > 0 ? '+' : '') + r.diff + '</td></tr>';
+          rows += '<tr><th scope="row" class="team"><span><span class="seed">' + r.seed + '</span>' + mark(r.team) + esc(r.team) + '</span></th><td>' + r.w + '</td><td>' + r.l + '</td><td>' + (r.t || 0) + '</td><td>' + r.pct + '</td><td>' + (gb === 0 ? '–' : gb) + '</td><td>' + r.rf + '</td><td>' + r.ra + '</td><td class="' + diffCls + '">' + (r.diff > 0 ? '+' : '') + r.diff + '</td></tr>';
         });
-        document.getElementById('stand-note').textContent = 'Final · updated July 26, 2026';
-        document.getElementById('stand-foot').textContent = season2026.note;
-        document.getElementById('playoffs').innerHTML = season2026.playoffs.map(function (g) {
+        document.getElementById('stand-note').textContent = 'Final · updated ' + longDate(data.updated);
+        document.getElementById('stand-foot').textContent = data.note || '';
+        var champ = (data.playoffs || []).filter(function (g) { return g.round === 'Championship'; })[0];
+        document.getElementById('playoffs-title').textContent = season + ' Playoffs';
+        if (champ) {
+          var hw = champ.homeScore > champ.awayScore;
+          var W = hw ? champ.home : champ.away, L = hw ? champ.away : champ.home;
+          var ws = hw ? champ.homeScore : champ.awayScore, ls = hw ? champ.awayScore : champ.homeScore;
+          var badge = TEAMS.indexOf(W) >= 0 ? '<img src="' + logo(W) + '" alt="' + esc(W) + ' logo">' : '';
+          document.getElementById('champ-banner').innerHTML = '<span class="badge">' + badge + '</span><div><div class="eyebrow">Champions · ' + longDate(champ.date) + '</div><div class="display">' + esc(W) + ' ' + ws + ', ' + esc(L) + ' ' + ls + '</div></div>';
+        }
+        document.getElementById('playoffs').innerHTML = (data.playoffs || []).map(function (g) {
           return scoreRow(g, g.round === 'Championship' ? 'Final' : g.round === 'Semifinal' ? 'Semi' : 'Rd 1');
         }).join('');
-        var res = season2026.results.map(function (r, i) { return [r, i]; }).sort(function (a, b) { return a[0].date < b[0].date ? 1 : a[0].date > b[0].date ? -1 : b[1] - a[1]; });
-        var html = '', day = null;
-        res.forEach(function (x) {
-          var g = x[0];
-          if (g.date !== day) {
-            if (day) html += '</div></div>';
-            day = g.date; var dt = parseDate(g.date);
-            html += '<div><div class="eyebrow red" style="margin-bottom:6px">' + DAYS3[dt.getDay()] + ', ' + MONTHS[dt.getMonth()] + ' ' + dt.getDate() + '</div><div class="box">';
-          }
-          html += scoreRow(g, '');
-        });
-        if (day) html += '</div></div>';
-        document.getElementById('results').innerHTML = html;
-        document.getElementById('results-note').textContent = '2026 regular season · ' + season2026.results.length + ' games · newest first';
+        if (data.results && data.results.length) {
+          var res = data.results.map(function (r, i) { return [r, i]; }).sort(function (a, b) { return a[0].date < b[0].date ? 1 : a[0].date > b[0].date ? -1 : b[1] - a[1]; });
+          var html = '', day = null;
+          res.forEach(function (x) {
+            var g = x[0];
+            if (g.date !== day) {
+              if (day) html += '</div></div>';
+              day = g.date; var dt = parseDate(g.date);
+              html += '<div><div class="eyebrow red" style="margin-bottom:6px">' + DAYS3[dt.getDay()] + ', ' + MONTHS[dt.getMonth()] + ' ' + dt.getDate() + '</div><div class="box">';
+            }
+            html += scoreRow(g, '');
+          });
+          if (day) html += '</div></div>';
+          document.getElementById('results').innerHTML = html;
+          document.getElementById('results-note').textContent = season + ' regular season · ' + data.results.length + ' games · newest first';
+        } else {
+          document.getElementById('results').innerHTML = '';
+          document.getElementById('results-note').textContent = 'Game-by-game results for ' + season + ' aren’t on the site yet. Final standings and playoff results are shown here.';
+        }
+        if (data.stats) { statsBtn.href = data.stats; statsBtn.textContent = season + ' player stats & league leaders'; statsBtn.hidden = false; } else { statsBtn.hidden = true; }
       } else {
         TEAMS.forEach(function (t) {
-          rows += '<tr><th scope="row" class="team"><span><span class="seed">–</span><img src="' + logo(t) + '" alt="">' + esc(t) + '</span></th><td>0</td><td>0</td><td>.000</td><td>–</td><td>0</td><td>0</td><td>0</td></tr>';
+          rows += '<tr><th scope="row" class="team"><span><span class="seed">–</span>' + mark(t) + esc(t) + '</span></th><td>0</td><td>0</td><td>0</td><td>.000</td><td>–</td><td>0</td><td>0</td><td>0</td></tr>';
         });
         document.getElementById('stand-note').textContent = 'Season starts June 5, 2027';
         document.getElementById('stand-foot').textContent = '';
         document.getElementById('results').innerHTML = '';
         document.getElementById('results-note').textContent = 'Final scores will appear here, newest first.';
+        statsBtn.hidden = true;
       }
       standEl.innerHTML = rows;
     }
 
+    function show(season) {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.season === season ? 'true' : 'false'); });
+      var url = new URL(location.href); url.searchParams.set('season', season); history.replaceState(null, '', url);
+      if (season === '2027') { render(season, null); return; }
+      if (cache[season]) { render(season, cache[season]); return; }
+      getJSON('/assets/data/season-' + season + '.json').then(function (d) { cache[season] = d; render(season, d); }).catch(function () { render(season, null); });
+    }
+
     tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.season); }); });
-    getJSON('/assets/data/season-2026.json').then(function (d) { season2026 = d; show(initial); }).catch(function () { show('2027'); });
+    show(initial);
   }
 })();

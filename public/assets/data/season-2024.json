@@ -1,0 +1,137 @@
+{
+ "season": 2024,
+ "final": true,
+ "stats": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSHOpjBn4d9ldyzTFW1_Ef02gyA8i2At-IG3C7eTqB-HtTRkZ5hQ0aoKYgyKztT7Hl60ZgzteExQ5y2/pubhtml",
+ "updated": "2024-07-28",
+ "standings": [
+  {
+   "seed": 1,
+   "team": "Brewers",
+   "w": 16,
+   "l": 4,
+   "t": 0,
+   "pct": ".800",
+   "rf": 159,
+   "ra": 74,
+   "diff": 85
+  },
+  {
+   "seed": 2,
+   "team": "Hot Wings",
+   "w": 16,
+   "l": 4,
+   "t": 0,
+   "pct": ".800",
+   "rf": 149,
+   "ra": 91,
+   "diff": 58
+  },
+  {
+   "seed": 3,
+   "team": "Chili Dogs",
+   "w": 11,
+   "l": 9,
+   "t": 1,
+   "pct": ".548",
+   "rf": 110,
+   "ra": 108,
+   "diff": 2
+  },
+  {
+   "seed": 4,
+   "team": "Gators",
+   "w": 8,
+   "l": 11,
+   "t": 0,
+   "pct": ".421",
+   "rf": 99,
+   "ra": 133,
+   "diff": -34
+  },
+  {
+   "seed": 5,
+   "team": "Bunt Cakes",
+   "w": 8,
+   "l": 13,
+   "t": 0,
+   "pct": ".381",
+   "rf": 107,
+   "ra": 130,
+   "diff": -23
+  },
+  {
+   "seed": 6,
+   "team": "Red Foxes",
+   "w": 6,
+   "l": 14,
+   "t": 0,
+   "pct": ".300",
+   "rf": 86,
+   "ra": 126,
+   "diff": -40
+  },
+  {
+   "seed": 7,
+   "team": "Rough Riders",
+   "w": 4,
+   "l": 14,
+   "t": 1,
+   "pct": ".237",
+   "rf": 106,
+   "ra": 154,
+   "diff": -48
+  }
+ ],
+ "playoffs": [
+  {
+   "round": "Championship",
+   "date": "2024-07-28",
+   "home": "Hot Wings",
+   "homeScore": 5,
+   "away": "Brewers",
+   "awayScore": 9
+  },
+  {
+   "round": "Semifinal",
+   "date": "2024-07-27",
+   "home": "Hot Wings",
+   "homeScore": 10,
+   "away": "Gators",
+   "awayScore": 4
+  },
+  {
+   "round": "Semifinal",
+   "date": "2024-07-27",
+   "home": "Brewers",
+   "homeScore": 2,
+   "away": "Chili Dogs",
+   "awayScore": 0
+  },
+  {
+   "round": "Round 1",
+   "date": "2024-07-25",
+   "home": "Chili Dogs",
+   "homeScore": 5,
+   "away": "Rough Riders",
+   "awayScore": 4
+  },
+  {
+   "round": "Round 1",
+   "date": "2024-07-25",
+   "home": "Gators",
+   "homeScore": 2,
+   "away": "Bunt Cakes",
+   "awayScore": 1
+  },
+  {
+   "round": "Round 1",
+   "date": "2024-07-23",
+   "home": "Red Foxes",
+   "homeScore": 2,
+   "away": "Rough Riders",
+   "awayScore": 6
+  }
+ ],
+ "note": "",
+ "results": []
+}

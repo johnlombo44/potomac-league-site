@@ -12,7 +12,8 @@
    "pct": ".706",
    "rf": 112,
    "ra": 79,
-   "diff": 33
+   "diff": 33,
+   "t": 0
   },
   {
    "seed": 2,
@@ -22,7 +23,8 @@
    "pct": ".647",
    "rf": 100,
    "ra": 68,
-   "diff": 32
+   "diff": 32,
+   "t": 0
   },
   {
    "seed": 3,
@@ -32,7 +34,8 @@
    "pct": ".647",
    "rf": 113,
    "ra": 100,
-   "diff": 13
+   "diff": 13,
+   "t": 0
   },
   {
    "seed": 4,
@@ -42,7 +45,8 @@
    "pct": ".500",
    "rf": 112,
    "ra": 118,
-   "diff": -6
+   "diff": -6,
+   "t": 0
   },
   {
    "seed": 5,
@@ -52,7 +56,8 @@
    "pct": ".471",
    "rf": 132,
    "ra": 118,
-   "diff": 14
+   "diff": 14,
+   "t": 0
   },
   {
    "seed": 6,
@@ -62,7 +67,8 @@
    "pct": ".400",
    "rf": 117,
    "ra": 113,
-   "diff": 4
+   "diff": 4,
+   "t": 0
   },
   {
    "seed": 7,
@@ -72,7 +78,8 @@
    "pct": ".438",
    "rf": 100,
    "ra": 106,
-   "diff": -6
+   "diff": -6,
+   "t": 0
   },
   {
    "seed": 8,
@@ -82,7 +89,8 @@
    "pct": ".176",
    "rf": 72,
    "ra": 156,
-   "diff": -84
+   "diff": -84,
+   "t": 0
   }
  ],
  "playoffs": [
@@ -613,5 +621,6 @@
    "away": "Yard Dogs",
    "awayScore": 10
   }
- ]
+ ],
+ "stats": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRRVzOS46qrgRmZlBIe_WFIprmxDbEJs0icmhXgVG66yQLSaUyQEg5_2k1REgsG3CjouBu1knP1Aw0u/pubhtml"
 }

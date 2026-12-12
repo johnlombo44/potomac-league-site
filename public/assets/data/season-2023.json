@@ -1,0 +1,137 @@
+{
+ "season": 2023,
+ "final": true,
+ "stats": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSghwk1jHjl0axk414uKgAsVoBKF8cYzk9RFD5YDM49Pd9uaW8nXgYSVodoJjNY4wx7YUtSRopxdn5H/pubhtml",
+ "updated": "2023-07-29",
+ "standings": [
+  {
+   "seed": 1,
+   "team": "Chili Dogs",
+   "w": 13,
+   "l": 6,
+   "t": 0,
+   "pct": ".684",
+   "rf": 123,
+   "ra": 74,
+   "diff": 49
+  },
+  {
+   "seed": 2,
+   "team": "Yard Dogs",
+   "w": 11,
+   "l": 7,
+   "t": 1,
+   "pct": ".605",
+   "rf": 89,
+   "ra": 83,
+   "diff": 6
+  },
+  {
+   "seed": 3,
+   "team": "Rough Riders",
+   "w": 11,
+   "l": 9,
+   "t": 0,
+   "pct": ".550",
+   "rf": 116,
+   "ra": 88,
+   "diff": 28
+  },
+  {
+   "seed": 4,
+   "team": "Red Foxes",
+   "w": 9,
+   "l": 9,
+   "t": 0,
+   "pct": ".500",
+   "rf": 71,
+   "ra": 92,
+   "diff": -21
+  },
+  {
+   "seed": 5,
+   "team": "Hot Wings",
+   "w": 9,
+   "l": 11,
+   "t": 0,
+   "pct": ".450",
+   "rf": 97,
+   "ra": 97,
+   "diff": 0
+  },
+  {
+   "seed": 6,
+   "team": "Bunt Cakes",
+   "w": 8,
+   "l": 12,
+   "t": 0,
+   "pct": ".400",
+   "rf": 74,
+   "ra": 123,
+   "diff": -49
+  },
+  {
+   "seed": 7,
+   "team": "Gators",
+   "w": 5,
+   "l": 12,
+   "t": 1,
+   "pct": ".306",
+   "rf": 76,
+   "ra": 89,
+   "diff": -13
+  }
+ ],
+ "playoffs": [
+  {
+   "round": "Championship",
+   "date": "2023-07-29",
+   "home": "Chili Dogs",
+   "homeScore": 10,
+   "away": "Bunt Cakes",
+   "awayScore": 1
+  },
+  {
+   "round": "Semifinal",
+   "date": "2023-07-27",
+   "home": "Chili Dogs",
+   "homeScore": 7,
+   "away": "Hot Wings",
+   "awayScore": 3
+  },
+  {
+   "round": "Semifinal",
+   "date": "2023-07-27",
+   "home": "Bunt Cakes",
+   "homeScore": 5,
+   "away": "Gators",
+   "awayScore": 2
+  },
+  {
+   "round": "Round 1",
+   "date": "2023-07-26",
+   "home": "Yard Dogs",
+   "homeScore": 2,
+   "away": "Gators",
+   "awayScore": 10
+  },
+  {
+   "round": "Round 1",
+   "date": "2023-07-26",
+   "home": "Red Foxes",
+   "homeScore": 2,
+   "away": "Hot Wings",
+   "awayScore": 9
+  },
+  {
+   "round": "Round 1",
+   "date": "2023-07-26",
+   "home": "Rough Riders",
+   "homeScore": 2,
+   "away": "Bunt Cakes",
+   "awayScore": 4
+  }
+ ],
+ "note": "",
+ "results": []
+}

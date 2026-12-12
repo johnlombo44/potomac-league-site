@@ -1,0 +1,137 @@
+{
+ "season": 2025,
+ "final": true,
+ "stats": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSd-gNvBPm1ZeyY8fCGCWGdSEuC9rW7H6BYpIAr3UHFY_GNTNHsELeWF2RrDDAcC8qDEK1p4jiBgkrM/pubhtml",
+ "updated": "2025-07-26",
+ "standings": [
+  {
+   "seed": 1,
+   "team": "Brewers",
+   "w": 15,
+   "l": 4,
+   "t": 0,
+   "pct": ".789",
+   "rf": 155,
+   "ra": 69,
+   "diff": 86
+  },
+  {
+   "seed": 2,
+   "team": "Hot Wings",
+   "w": 14,
+   "l": 5,
+   "t": 0,
+   "pct": ".737",
+   "rf": 132,
+   "ra": 87,
+   "diff": 45
+  },
+  {
+   "seed": 3,
+   "team": "Chili Dogs",
+   "w": 12,
+   "l": 6,
+   "t": 0,
+   "pct": ".667",
+   "rf": 96,
+   "ra": 97,
+   "diff": -1
+  },
+  {
+   "seed": 4,
+   "team": "Gators",
+   "w": 7,
+   "l": 11,
+   "t": 0,
+   "pct": ".389",
+   "rf": 97,
+   "ra": 124,
+   "diff": -27
+  },
+  {
+   "seed": 5,
+   "team": "Bunt Cakes",
+   "w": 7,
+   "l": 12,
+   "t": 0,
+   "pct": ".368",
+   "rf": 94,
+   "ra": 124,
+   "diff": -30
+  },
+  {
+   "seed": 6,
+   "team": "Yard Dogs",
+   "w": 7,
+   "l": 13,
+   "t": 0,
+   "pct": ".350",
+   "rf": 129,
+   "ra": 142,
+   "diff": -13
+  },
+  {
+   "seed": 7,
+   "team": "Rough Riders",
+   "w": 4,
+   "l": 15,
+   "t": 0,
+   "pct": ".211",
+   "rf": 90,
+   "ra": 150,
+   "diff": -60
+  }
+ ],
+ "playoffs": [
+  {
+   "round": "Championship",
+   "date": "2025-07-26",
+   "home": "Brewers",
+   "homeScore": 3,
+   "away": "Yard Dogs",
+   "awayScore": 4
+  },
+  {
+   "round": "Semifinal",
+   "date": "2025-07-25",
+   "home": "Hot Wings",
+   "homeScore": 2,
+   "away": "Yard Dogs",
+   "awayScore": 8
+  },
+  {
+   "round": "Semifinal",
+   "date": "2025-07-25",
+   "home": "Brewers",
+   "homeScore": 6,
+   "away": "Gators",
+   "awayScore": 1
+  },
+  {
+   "round": "Round 1",
+   "date": "2025-07-23",
+   "home": "Chili Dogs",
+   "homeScore": 2,
+   "away": "Yard Dogs",
+   "awayScore": 5
+  },
+  {
+   "round": "Round 1",
+   "date": "2025-07-23",
+   "home": "Gators",
+   "homeScore": 8,
+   "away": "Bunt Cakes",
+   "awayScore": 4
+  },
+  {
+   "round": "Round 1",
+   "date": "2025-07-22",
+   "home": "Yard Dogs",
+   "homeScore": 7,
+   "away": "Rough Riders",
+   "awayScore": 6
+  }
+ ],
+ "note": "",
+ "results": []
+}
