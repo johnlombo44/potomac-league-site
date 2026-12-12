@@ -11,7 +11,10 @@ nav: schedule
       <h1 class="display">2027 Schedule</h1>
       <p>84 games · June 5 – July 18 · Every game at Capital One Park</p>
     </div>
-    <a class="btn btn-sm btn-outline-light" href="/scores/">Scores &amp; Standings</a>
+    <div class="hero-actions" style="margin:0">
+      <a class="btn btn-sm btn-white" href="#live-calendar">Live calendar &amp; updates</a>
+      <a class="btn btn-sm btn-outline-light" href="/scores/">Scores &amp; Standings</a>
+    </div>
   </div>
 </section>
 
@@ -25,4 +28,14 @@ nav: schedule
   <p id="schedule-summary" style="margin:0 0 16px;font-size:14px;color:var(--muted)" aria-live="polite">Loading the schedule…</p>
   <div id="schedule" class="stack"></div>
   <noscript><p>The schedule needs JavaScript. You can also view it on <a href="https://www.potomacleague.org/">potomacleague.org</a>.</p></noscript>
+</section>
+
+<section class="tint-band" id="live-calendar">
+  <div class="wrap section">
+    <div class="section-head"><h2 class="display">Live calendar &amp; schedule updates</h2><a href="https://teamup.com/ksif3txqx5cm8r3rnm?tz=Calendar%20default&amp;showProfileAndInfo=0&amp;showSidepanel=1&amp;showViewHeader=1&amp;showAgendaDetails=0&amp;showDateControls=1&amp;showDateRange=1" target="_blank" rel="noopener">Open full calendar →</a></div>
+    <p style="margin:-8px 0 20px;color:var(--body);max-width:760px">Rainouts, makeup games and time changes are posted to the league's live calendar first. Check here before you head to the park.</p>
+    <div class="teamup-frame">
+      <iframe src="https://teamup.com/ksif3txqx5cm8r3rnm?tz=Calendar%20default&amp;showProfileAndInfo=0&amp;showSidepanel=1&amp;showViewHeader=1&amp;showAgendaDetails=0&amp;showDateControls=1&amp;showDateRange=1" title="Potomac League live calendar (Teamup)" loading="lazy"></iframe>
+    </div>
+  </div>
 </section>
