@@ -201,4 +201,18 @@
     tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.season); }); });
     show(initial);
   }
+
+  // ---- Photo gallery lightbox ----
+  var lb = document.getElementById('lightbox');
+  if (lb) {
+    var items = Array.prototype.slice.call(document.querySelectorAll('.pg-item'));
+    var idx = 0, img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap');
+    function openAt(i) { idx = (i + items.length) % items.length; var it = items[idx]; img.src = it.dataset.full; img.alt = it.dataset.caption; cap.textContent = it.dataset.caption; if (!lb.open) lb.showModal(); }
+    items.forEach(function (it, i) { it.addEventListener('click', function () { openAt(i); }); });
+    lb.querySelector('.lb-prev').addEventListener('click', function () { openAt(idx - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function () { openAt(idx + 1); });
+    lb.querySelector('.lb-close').addEventListener('click', function () { lb.close(); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+    document.addEventListener('keydown', function (e) { if (!lb.open) return; if (e.key === 'ArrowLeft') openAt(idx - 1); if (e.key === 'ArrowRight') openAt(idx + 1); });
+  }
 })();
