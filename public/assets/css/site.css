@@ -586,3 +586,10 @@ table.hist { min-width: 0; }
 .team-sponsor { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 24px; background: #fff; }
 .team-sponsor img { max-height: 64px; max-width: 220px; object-fit: contain; }
 .team-sponsor .tsn { font-size: 13px; color: var(--muted); }
+
+/* 2020 recap */
+.recap2020 { margin-top: 20px; }
+.recap2020 .recap-head { display: flex; gap: 14px; align-items: center; margin-bottom: 6px; }
+.recap2020 .badge { width: 64px; height: 64px; flex: none; }
+.recap2020 .badge img { width: 100%; height: 100%; object-fit: contain; }
+.recap2020 h3 { margin: 4px 0 0; }
