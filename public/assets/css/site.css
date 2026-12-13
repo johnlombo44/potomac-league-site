@@ -581,3 +581,8 @@ table.hist { min-width: 0; }
 .roster26 table.roster th.team, .roster26 table.roster td { white-space: normal; }
 .roster26 table.roster th.team > span.rn, .roster26 table.roster th.team > span.rs { display: block; }
 .roster26 table.roster { min-width: 0; width: 100%; }
+
+/* Team sponsor (team pages) */
+.team-sponsor { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 24px; background: #fff; }
+.team-sponsor img { max-height: 64px; max-width: 220px; object-fit: contain; }
+.team-sponsor .tsn { font-size: 13px; color: var(--muted); }

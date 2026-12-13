@@ -15,6 +15,17 @@ COACHES = {  # head coaches, confirmed for 2027
 # Add players after the draft, e.g. "Hot Wings": [{"num": "12", "name": "Pat Smith", "pos": "RHP", "school": "Georgetown"}]
 ROSTERS = {}
 
+# 2026 team sponsors (from the old site; Hot Wings confirmed by John)
+TEAM_SPONSORS = {
+    "Brewers": ("Lafayette Federal Credit Union", "lafayette-fcu.png", "https://www.lfcu.org/"),
+    "Bunt Cakes": ("Dr. Goldberg & Associates", "dr-goldberg.png", "https://www.drgoldberg.org/"),
+    "Chili Dogs": ("Cheers Sports", "cheers-sports.png", "https://cheerssports.com/"),
+    "Hot Wings": ("Clark Construction", "clark-construction.png", "https://www.clarkconstruction.com/"),
+    "Rough Riders": ("The Fortessa Store", "fortessa.png", ""),
+    "Sliders": ("Buchanan Wealth Management", "buchanan.png", "https://www.buchananwealth.com/"),
+    "Yard Dogs": ("Sports Plus", "sports-plus.png", "https://sportsplusteam.com/"),
+}
+
 PLAYOFF_2026 = {
     "Hot Wings": "2026 Champions", "Yard Dogs": "2026 Runner-up",
     "Gators": "Lost in 2026 semifinal", "Rough Riders": "Lost in 2026 semifinal",
@@ -109,6 +120,12 @@ def pages(out):
                            f'<h3 class="display">{len(picks)} {"selection" if len(picks) == 1 else "selections"}</h3><ul class="honorees compact">'
                            + "".join(f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span><span class="pc">{sub_line(p)}</span></span></li>' for p in picks)
                            + '</ul><a href="/all-league/">Full All-Potomac League team →</a></div>')
+        sp = TEAM_SPONSORS.get(name)
+        sponsor_html = ""
+        if sp:
+            img = f'<img src="/assets/img/sponsors/{sp[1]}" alt="{esc(sp[0])}" loading="lazy">'
+            inner = f'<a href="{sp[2]}" target="_blank" rel="noopener">{img}</a>' if sp[2] else img
+            sponsor_html = f'<div class="team-sponsor"><span class="eyebrow">Team sponsor</span>{inner}<span class="tsn">{esc(sp[0])}</span></div>'
         last_roster = r26.get(name, [])
         roster26_html = ""
         if last_roster:
@@ -150,6 +167,7 @@ def pages(out):
       </div>
     </div>
     <div class="col-side">
+      {sponsor_html}
       <h2 class="display" style="margin:0 0 16px;font-size:40px;color:var(--navy)">Roster</h2>
       {roster_html}
       {honors_html}
