@@ -547,3 +547,37 @@ table.hist { min-width: 0; }
 .lb-nav { position: fixed; top: 50%; transform: translateY(-50%); font-size: 52px; color: #fff; background: rgba(255,255,255,.08); border: 0; width: 52px; height: 72px; border-radius: 8px; cursor: pointer; }
 .lb-prev { left: 12px; } .lb-next { right: 12px; }
 @media (max-width: 600px) { .lb-nav { top: auto; bottom: 18px; transform: none; } }
+
+/* 2026 roster (team pages) */
+.roster26 { margin-top: 24px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.roster26 summary { list-style: none; cursor: pointer; padding: 16px 18px; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: end; }
+.roster26 summary::-webkit-details-marker { display: none; }
+.roster26 summary .eyebrow { grid-column: 1 / -1; }
+.roster26 summary .display { font-size: 28px; color: var(--navy); line-height: 1; }
+.roster26 summary .cnt { font-size: 13px; color: var(--muted); }
+.roster26 summary .cnt::after { content: " ▾"; }
+.roster26[open] summary .cnt::after { content: " ▴"; }
+.roster26 .table-wrap { padding: 0 12px 4px; }
+.roster26 .note { padding: 0 18px 14px; }
+.roster .rn { display: block; font-weight: 700; }
+.roster .rs { display: block; font-size: 12.5px; color: var(--muted); font-weight: 400; }
+.al-star { color: var(--gold); }
+
+/* Prospect teams */
+.pt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.pt-card { background: #fff; color: var(--body); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+.pt-head { display: flex; gap: 14px; align-items: center; }
+.pt-head .logo-tile { width: 72px; height: 72px; flex: none; }
+.pt-head .logo-tile img { width: 100%; height: 100%; object-fit: contain; }
+.pt-head h3 { margin: 0; font-size: 28px; color: var(--navy); line-height: 1; }
+.pt-head p { margin: 6px 0 0; font-size: 13.5px; color: var(--muted); }
+.pt-sponsors .sp-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+.pt-sponsors a { display: flex; align-items: center; justify-content: center; height: 52px; min-width: 96px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.pt-sponsors img { max-height: 40px; max-width: 120px; object-fit: contain; }
+.sp-text { font-weight: 700; color: var(--navy); font-size: 14px; }
+.pt-card .roster26 { margin-top: 0; }
+.pt-thanks { margin: 20px 0 0; color: #dcdce6; font-size: 14px; }
+.pt-thanks a { color: #fff; text-decoration: underline; }
+.roster26 table.roster th.team, .roster26 table.roster td { white-space: normal; }
+.roster26 table.roster th.team > span.rn, .roster26 table.roster th.team > span.rs { display: block; }
+.roster26 table.roster { min-width: 0; width: 100%; }

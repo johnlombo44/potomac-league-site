@@ -43,6 +43,8 @@ def pages(out):
     stand = {r["team"]: r for r in s26["standings"]}
     al = {t["team"]: t["players"] for t in json.loads((data / "all-league-2026.json").read_text())["teams"]}
     by_name = {t["name"]: t for t in teams}
+    r26 = json.loads((data / "rosters-2026.json").read_text())["teams"]
+    YR = {"Freshman": "Fr", "Sophomore": "So", "Junior": "Jr", "Senior": "Sr"}
 
     # ---- index ----
     cards = []
@@ -107,6 +109,19 @@ def pages(out):
                            f'<h3 class="display">{len(picks)} {"selection" if len(picks) == 1 else "selections"}</h3><ul class="honorees compact">'
                            + "".join(f'<li class="honoree">{college_badge(p["college"])}<span><span class="pn">{esc(p["name"])}</span><span class="pc">{sub_line(p)}</span></span></li>' for p in picks)
                            + '</ul><a href="/all-league/">Full All-Potomac League team →</a></div>')
+        last_roster = r26.get(name, [])
+        roster26_html = ""
+        if last_roster:
+            al_names = {p["name"] for p in picks}
+            def star(n):
+                return ' <span class="al-star" title="2026 All-Potomac League" aria-label="2026 All-Potomac League">★</span>' if n in al_names or n.replace("Alexander ", "Alex ") in al_names else ""
+            rows26 = "".join(
+                f'<tr><td>{esc(p["num"])}</td><th scope="row" class="team"><span class="rn">{esc(p["name"])}{star(p["name"])}</span>'
+                f'<span class="rs">{esc(p["college"] or "College TBD")}{" · " + esc(p["hs"]) if p["hs"] else ""}</span></th>'
+                f'<td>{YR.get(p["year"], "")}</td></tr>' for p in last_roster)
+            roster26_html = (f'<details class="roster26" id="roster-2026"><summary><span class="eyebrow red">2026 season</span><span class="display">2026 Roster</span><span class="cnt">{len(last_roster)} players</span></summary>'
+                             '<div class="table-wrap"><table class="stand roster"><thead><tr><th scope="col">#</th><th scope="col" class="team">Player · College · High school</th><th scope="col">Yr</th></tr></thead>'
+                             f'<tbody>{rows26}</tbody></table></div><p class="note" style="margin:8px 0 0">★ 2026 All-Potomac League</p></details>')
         prev_t, next_t = teams[i - 1], teams[(i + 1) % len(teams)]
         body = f'''<section class="team-hero">
   <div class="wrap">
@@ -138,6 +153,7 @@ def pages(out):
       <h2 class="display" style="margin:0 0 16px;font-size:40px;color:var(--navy)">Roster</h2>
       {roster_html}
       {honors_html}
+      {roster26_html}
     </div>
   </div>
   <nav class="team-nav" aria-label="Other teams">

@@ -1,0 +1,1337 @@
+{
+ "season": 2026,
+ "teams": {
+  "Brewers": [
+   {
+    "num": "1",
+    "name": "Ian Weber",
+    "hs": "Centreville",
+    "college": "Washington & Lee University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "2",
+    "name": "Connor Borelli",
+    "hs": "Langley",
+    "college": "LaGrange College",
+    "year": "Freshman"
+   },
+   {
+    "num": "3",
+    "name": "Harrison Ludington",
+    "hs": "Forest Park",
+    "college": "Hood College",
+    "year": "Senior"
+   },
+   {
+    "num": "4",
+    "name": "Brady Burkhart",
+    "hs": "Battlefield",
+    "college": "PDG Academy",
+    "year": "Freshman"
+   },
+   {
+    "num": "5",
+    "name": "Ben Bosse",
+    "hs": "Patriot",
+    "college": "Richard Bland College",
+    "year": "Freshman"
+   },
+   {
+    "num": "6",
+    "name": "Dylan Hassan",
+    "hs": "Centreville",
+    "college": "University of Mary Washington",
+    "year": "Sophomore"
+   },
+   {
+    "num": "7",
+    "name": "Andrew Welch",
+    "hs": "Yorktown",
+    "college": "Haverford College",
+    "year": "Freshman"
+   },
+   {
+    "num": "9",
+    "name": "Will Frye",
+    "hs": "Forest Park",
+    "college": "Patrick & Henry Community College",
+    "year": "Freshman"
+   },
+   {
+    "num": "10",
+    "name": "Christian Carver",
+    "hs": "Freedom",
+    "college": "Shenandoah University",
+    "year": "Senior"
+   },
+   {
+    "num": "11",
+    "name": "Thomas Jewett",
+    "hs": "Paul VI",
+    "college": "Radford University",
+    "year": "Freshman"
+   },
+   {
+    "num": "12",
+    "name": "Grayson Shield",
+    "hs": "Gloucester",
+    "college": "University of Richmond",
+    "year": "Freshman"
+   },
+   {
+    "num": "13",
+    "name": "Samuel Chase",
+    "hs": "St. John's School (TX)",
+    "college": "Washington & Lee University",
+    "year": "Junior"
+   },
+   {
+    "num": "15",
+    "name": "Josh Weppner",
+    "hs": "Battlefield",
+    "college": "Christopher Newport University",
+    "year": "Freshman"
+   },
+   {
+    "num": "18",
+    "name": "Evit Dwyer",
+    "hs": "Bloomfield",
+    "college": "Arcadia University",
+    "year": "Junior"
+   },
+   {
+    "num": "20",
+    "name": "Theodore Benach",
+    "hs": "Jackson-Reed",
+    "college": "St. Lawrence University",
+    "year": "Freshman"
+   },
+   {
+    "num": "21",
+    "name": "Landon Ludington",
+    "hs": "Forest Park",
+    "college": "Marymount University",
+    "year": "Freshman"
+   },
+   {
+    "num": "22",
+    "name": "Leo Holt",
+    "hs": "Yorktown",
+    "college": "Penn State Harrisburg",
+    "year": "Freshman"
+   },
+   {
+    "num": "24",
+    "name": "Patrick Sido",
+    "hs": "West Springfield",
+    "college": "Mary Baldwin University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "27",
+    "name": "Ben Pew",
+    "hs": "Maret School",
+    "college": "Haverford College",
+    "year": "Junior"
+   },
+   {
+    "num": "28",
+    "name": "Tony Diller",
+    "hs": "The Potomac School",
+    "college": "Bard College",
+    "year": "Freshman"
+   },
+   {
+    "num": "30",
+    "name": "Aaron Ritenour",
+    "hs": "Gainesville",
+    "college": "East Tennessee State University",
+    "year": "Freshman"
+   },
+   {
+    "num": "34",
+    "name": "Brodie Carver",
+    "hs": "Freedom",
+    "college": "Shenandoah University",
+    "year": "Freshman"
+   },
+   {
+    "num": "",
+    "name": "Kyle Ausgotharp",
+    "hs": "Freedom",
+    "college": "Shippensburg University",
+    "year": "Junior"
+   },
+   {
+    "num": "",
+    "name": "Liam Moriarty",
+    "hs": "Lightridge",
+    "college": "Hood College",
+    "year": "Senior"
+   }
+  ],
+  "Bunt Cakes": [
+   {
+    "num": "0",
+    "name": "Owen Woodward",
+    "hs": "Yorktown",
+    "college": "Franklin & Marshall College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "1",
+    "name": "Jake Adamec",
+    "hs": "The Potomac School",
+    "college": "Stevenson University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "3",
+    "name": "JW Riggins",
+    "hs": "McLean",
+    "college": "Georgetown University",
+    "year": "Freshman"
+   },
+   {
+    "num": "4",
+    "name": "Dylan Waits",
+    "hs": "Gonzaga",
+    "college": "Washington & Lee University",
+    "year": "Freshman"
+   },
+   {
+    "num": "5",
+    "name": "Jack Ross",
+    "hs": "Hayfield",
+    "college": "Marymount University",
+    "year": "Freshman"
+   },
+   {
+    "num": "7",
+    "name": "Connor Wilkerson",
+    "hs": "Huntingtown",
+    "college": "St. Mary's College",
+    "year": "Senior"
+   },
+   {
+    "num": "8",
+    "name": "Sean Kelley",
+    "hs": "Chantilly",
+    "college": "Chatham University",
+    "year": "Junior"
+   },
+   {
+    "num": "9",
+    "name": "Cameron Moore",
+    "hs": "Washington (WV)",
+    "college": "Fairmont State University",
+    "year": "Senior"
+   },
+   {
+    "num": "10",
+    "name": "Luke Forde",
+    "hs": "Gonzaga",
+    "college": "Catholic University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "11",
+    "name": "Gavin Genovese",
+    "hs": "Gainesville",
+    "college": "University of Lynchburg",
+    "year": "Freshman"
+   },
+   {
+    "num": "12",
+    "name": "Charlie Erlanger",
+    "hs": "McLean",
+    "college": "Chatham University",
+    "year": "Freshman"
+   },
+   {
+    "num": "13",
+    "name": "Mason Green",
+    "hs": "Gonzaga",
+    "college": "Pomona College",
+    "year": "Junior"
+   },
+   {
+    "num": "15",
+    "name": "Justin Lanouette",
+    "hs": "Freedom",
+    "college": "Randolph-Macon College",
+    "year": "Junior"
+   },
+   {
+    "num": "18",
+    "name": "Kevin Carpenter-Holmes",
+    "hs": "Sidwell Friends",
+    "college": "University of Rochester",
+    "year": "Sophomore"
+   },
+   {
+    "num": "19",
+    "name": "Carter Schuster",
+    "hs": "Independence",
+    "college": "Wingate University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "20",
+    "name": "Liam Cardman",
+    "hs": "West Potomac",
+    "college": "Catholic University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "21",
+    "name": "Palmer Griffin",
+    "hs": "Hayfield",
+    "college": "Roanoke College",
+    "year": "Senior"
+   },
+   {
+    "num": "22",
+    "name": "Tucker Whitacre",
+    "hs": "Westfield",
+    "college": "University of Lynchburg",
+    "year": "Freshman"
+   },
+   {
+    "num": "23",
+    "name": "Luke Sullivan",
+    "hs": "Patriot",
+    "college": "Radford University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "24",
+    "name": "Levi Fear",
+    "hs": "Brentsville District",
+    "college": "Virginia Wesleyan University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "30",
+    "name": "Reid Turner",
+    "hs": "McLean",
+    "college": "Shenandoah University",
+    "year": "Freshman"
+   },
+   {
+    "num": "32",
+    "name": "Nicholas Griffin",
+    "hs": "Hayfield",
+    "college": "Stevenson University",
+    "year": "Senior"
+   },
+   {
+    "num": "44",
+    "name": "Matthew Roussey",
+    "hs": "Paul VI",
+    "college": "Christopher Newport University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "47",
+    "name": "Cal Oakley",
+    "hs": "Westfield",
+    "college": "Seton Hill University",
+    "year": "Sophomore"
+   }
+  ],
+  "Chili Dogs": [
+   {
+    "num": "1",
+    "name": "Max Julyan",
+    "hs": "James Madison",
+    "college": "Saint Peter's University",
+    "year": "Freshman"
+   },
+   {
+    "num": "2",
+    "name": "Kyle Tyrrell",
+    "hs": "James Madison",
+    "college": "Roanoke College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "4",
+    "name": "Tyler Katz",
+    "hs": "Chantilly",
+    "college": "Salisbury University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "6",
+    "name": "Kyler Rodgers",
+    "hs": "Herndon",
+    "college": "Eastern Mennonite University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "7",
+    "name": "Trevor Harris",
+    "hs": "Fairfax Homeschool",
+    "college": "Eastern University",
+    "year": "Senior"
+   },
+   {
+    "num": "8",
+    "name": "Elijah Laughman",
+    "hs": "Osbourn Park",
+    "college": "University of Lynchburg",
+    "year": "Sophomore"
+   },
+   {
+    "num": "9",
+    "name": "Andrew Wise",
+    "hs": "Fairfax",
+    "college": "Eastern Mennonite University",
+    "year": "Senior"
+   },
+   {
+    "num": "10",
+    "name": "Cliff Ewell",
+    "hs": "Westfield",
+    "college": "Virginia Wesleyan University",
+    "year": "Senior"
+   },
+   {
+    "num": "12",
+    "name": "Ben Florkowski",
+    "hs": "Dominion",
+    "college": "Eastern Mennonite University",
+    "year": "Junior"
+   },
+   {
+    "num": "13",
+    "name": "Tyler Novatka",
+    "hs": "Stone Bridge",
+    "college": "Coast Guard Academy",
+    "year": "Freshman"
+   },
+   {
+    "num": "14",
+    "name": "Joe Petrella",
+    "hs": "Cedar Lane",
+    "college": "Seton Hill University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "16",
+    "name": "Jimmy Bollini",
+    "hs": "James Madison",
+    "college": "Salisbury University",
+    "year": "Freshman"
+   },
+   {
+    "num": "17",
+    "name": "Luke Tilley",
+    "hs": "Chantilly",
+    "college": "Eastern Mennonite University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "18",
+    "name": "Jaylon Surell",
+    "hs": "West Springfield",
+    "college": "Stevenson University",
+    "year": "Senior"
+   },
+   {
+    "num": "20",
+    "name": "Kase Cochran",
+    "hs": "Westfield",
+    "college": "University of Lynchburg",
+    "year": "Sophomore"
+   },
+   {
+    "num": "21",
+    "name": "Daniel Killoran",
+    "hs": "James Madison",
+    "college": "Eastern Mennonite University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "22",
+    "name": "Trevor Gjormand",
+    "hs": "James Madison",
+    "college": "Eastern Mennonite University",
+    "year": "Senior"
+   },
+   {
+    "num": "27",
+    "name": "Hector Orozco",
+    "hs": "James Madison",
+    "college": "Roanoke College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "34",
+    "name": "Ben Warner",
+    "hs": "Alexandria City",
+    "college": "Northampton Community College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "51",
+    "name": "Zach Danielczyk",
+    "hs": "Oakton",
+    "college": "Eastern Mennonite University",
+    "year": "Senior"
+   },
+   {
+    "num": "77",
+    "name": "Kevin Wozniak",
+    "hs": "Chantilly",
+    "college": "Shenandoah University",
+    "year": "Freshman"
+   },
+   {
+    "num": "",
+    "name": "Luke Ayer",
+    "hs": "James Madison",
+    "college": "TNXL Academy",
+    "year": "Freshman"
+   },
+   {
+    "num": "",
+    "name": "Niko Papathanasiou",
+    "hs": "James Madison",
+    "college": "Ferrum College",
+    "year": "Sophomore"
+   }
+  ],
+  "Gators": [
+   {
+    "num": "1",
+    "name": "Barrett Baker",
+    "hs": "West Potomac",
+    "college": "Drew University",
+    "year": "Freshman"
+   },
+   {
+    "num": "2",
+    "name": "Jonah Meyer",
+    "hs": "Westfield",
+    "college": "Washington & Jefferson College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "3",
+    "name": "Shaw Turton",
+    "hs": "Westminster",
+    "college": "Randolph-Macon College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "4",
+    "name": "Beau Branch",
+    "hs": "Wakefield",
+    "college": "UVA Wise",
+    "year": "Sophomore"
+   },
+   {
+    "num": "5",
+    "name": "Porter Speece",
+    "hs": "Sidwell Friends",
+    "college": "University of Chicago",
+    "year": "Freshman"
+   },
+   {
+    "num": "7",
+    "name": "Randol Lachapel",
+    "hs": "Justice",
+    "college": "",
+    "year": "Freshman"
+   },
+   {
+    "num": "9",
+    "name": "Eric Powell",
+    "hs": "Hayfield",
+    "college": "University of Mary Washington",
+    "year": "Senior"
+   },
+   {
+    "num": "10",
+    "name": "Jackson Baker",
+    "hs": "West Potomac",
+    "college": "Salisbury University",
+    "year": "Junior"
+   },
+   {
+    "num": "11",
+    "name": "Nathan Jackson",
+    "hs": "Courtland",
+    "college": "Longwood University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "12",
+    "name": "Jack Beard",
+    "hs": "Loudoun County",
+    "college": "Marymount University",
+    "year": "Junior"
+   },
+   {
+    "num": "14",
+    "name": "Kai Freeman",
+    "hs": "Justice",
+    "college": "Montgomery College",
+    "year": "Junior"
+   },
+   {
+    "num": "17",
+    "name": "Owen Bourgeois",
+    "hs": "ACS Cobham (London)",
+    "college": "George Washington University",
+    "year": "Freshman"
+   },
+   {
+    "num": "20",
+    "name": "Landon Bauer",
+    "hs": "Loudoun Valley",
+    "college": "James Madison University",
+    "year": "Freshman"
+   },
+   {
+    "num": "22",
+    "name": "Jack Clarke",
+    "hs": "Stone Bridge",
+    "college": "Frederick Community College",
+    "year": ""
+   },
+   {
+    "num": "25",
+    "name": "Zach Zabko",
+    "hs": "West Springfield",
+    "college": "Emory & Henry College",
+    "year": "Freshman"
+   },
+   {
+    "num": "27",
+    "name": "Spencer Way",
+    "hs": "Mountain View",
+    "college": "Randolph-Macon College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "28",
+    "name": "Ronald Castillo",
+    "hs": "Justice",
+    "college": "Richard Bland College",
+    "year": "Freshman"
+   },
+   {
+    "num": "33",
+    "name": "Aiden Gallagher",
+    "hs": "Paul VI",
+    "college": "James Madison University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "37",
+    "name": "Connor Hughes",
+    "hs": "Briar Woods",
+    "college": "Trevecca Nazarene University",
+    "year": "Senior"
+   },
+   {
+    "num": "44",
+    "name": "Will Emerson",
+    "hs": "Paul VI",
+    "college": "Roanoke College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "55",
+    "name": "Patrick Kelly",
+    "hs": "Langley",
+    "college": "McDaniel College",
+    "year": "Senior"
+   },
+   {
+    "num": "85",
+    "name": "Thomas Antonio",
+    "hs": "West Springfield",
+    "college": "Hagerstown Community College",
+    "year": "Sophomore"
+   }
+  ],
+  "Hot Wings": [
+   {
+    "num": "1",
+    "name": "Evan George",
+    "hs": "Lake Braddock",
+    "college": "Marymount University",
+    "year": "Freshman"
+   },
+   {
+    "num": "2",
+    "name": "Campbell Short",
+    "hs": "South Lakes",
+    "college": "Ferrum College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "3",
+    "name": "Matt Schaeb",
+    "hs": "Lake Braddock",
+    "college": "Christopher Newport University",
+    "year": "Freshman"
+   },
+   {
+    "num": "4",
+    "name": "Edward Ridolfi",
+    "hs": "Independence",
+    "college": "Shenandoah University",
+    "year": "Freshman"
+   },
+   {
+    "num": "5",
+    "name": "Owen Wojciechowski",
+    "hs": "South Lakes",
+    "college": "Ferrum College",
+    "year": "Junior"
+   },
+   {
+    "num": "7",
+    "name": "Wyatt Pence",
+    "hs": "The Potomac School",
+    "college": "Roanoke College",
+    "year": "Junior"
+   },
+   {
+    "num": "8",
+    "name": "Jackson Freeman",
+    "hs": "Fairfax",
+    "college": "Montgomery College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "9",
+    "name": "Nicholas Caywood",
+    "hs": "Chantilly",
+    "college": "Washington & Lee University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "11",
+    "name": "Cort Bringham",
+    "hs": "Wakefield",
+    "college": "University of South Carolina Beaufort",
+    "year": "Sophomore"
+   },
+   {
+    "num": "12",
+    "name": "Ryan Hartle",
+    "hs": "Fairfax",
+    "college": "North Central Texas College",
+    "year": "Freshman"
+   },
+   {
+    "num": "14",
+    "name": "Henry Stewart",
+    "hs": "West Springfield",
+    "college": "Richard Bland College",
+    "year": "Junior"
+   },
+   {
+    "num": "15",
+    "name": "Kameron Johnson",
+    "hs": "South Lakes",
+    "college": "Eastern Mennonite University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "17",
+    "name": "Alexander Caywood",
+    "hs": "Chantilly",
+    "college": "Washington & Lee University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "18",
+    "name": "Jackson Wilburn",
+    "hs": "Gonzaga",
+    "college": "Bentley University",
+    "year": "Junior"
+   },
+   {
+    "num": "19",
+    "name": "Michael Bowden",
+    "hs": "Independence",
+    "college": "Christopher Newport University",
+    "year": "Freshman"
+   },
+   {
+    "num": "20",
+    "name": "Nathan Loy",
+    "hs": "Gainesville",
+    "college": "Bridgewater College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "21",
+    "name": "Brayden Gibson",
+    "hs": "Lake Braddock",
+    "college": "Geneva College",
+    "year": "Freshman"
+   },
+   {
+    "num": "26",
+    "name": "Rocky Green",
+    "hs": "South Lakes",
+    "college": "Virginia Military Institute",
+    "year": "Junior"
+   },
+   {
+    "num": "32",
+    "name": "Weston Yount",
+    "hs": "Mountain View",
+    "college": "Christopher Newport University",
+    "year": "Freshman"
+   },
+   {
+    "num": "34",
+    "name": "Banks Holman",
+    "hs": "West Potomac",
+    "college": "Denison University",
+    "year": "Freshman"
+   },
+   {
+    "num": "40",
+    "name": "Timothy Hootselle",
+    "hs": "Mountain View",
+    "college": "Roanoke College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "48",
+    "name": "Brandon Willis",
+    "hs": "South Lakes",
+    "college": "Eastern Mennonite University",
+    "year": "Junior"
+   },
+   {
+    "num": "",
+    "name": "CJ Kemmerer",
+    "hs": "South Lakes",
+    "college": "Ferrum College",
+    "year": "Sophomore"
+   }
+  ],
+  "Rough Riders": [
+   {
+    "num": "1",
+    "name": "Alex Raymond",
+    "hs": "Westfield",
+    "college": "Marymount University",
+    "year": "Freshman"
+   },
+   {
+    "num": "2",
+    "name": "Zachary Burstein",
+    "hs": "Landon School",
+    "college": "Bates College",
+    "year": "Freshman"
+   },
+   {
+    "num": "3",
+    "name": "Josh Burstein",
+    "hs": "Landon School",
+    "college": "Kenyon College",
+    "year": "Freshman"
+   },
+   {
+    "num": "4",
+    "name": "Graham Rosenberg",
+    "hs": "Centreville",
+    "college": "University of Mary Washington",
+    "year": "Freshman"
+   },
+   {
+    "num": "5",
+    "name": "Jackson Cheung",
+    "hs": "Stephen Decatur",
+    "college": "Randolph-Macon College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "6",
+    "name": "George Lee",
+    "hs": "Landon School",
+    "college": "Denison University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "7",
+    "name": "Alex Rose",
+    "hs": "Oakton",
+    "college": "Shepherd University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "8",
+    "name": "Isiah Williams",
+    "hs": "Maret",
+    "college": "Dickinson College",
+    "year": "Freshman"
+   },
+   {
+    "num": "9",
+    "name": "Bennett Zippel",
+    "hs": "West Potomac",
+    "college": "Marymount University",
+    "year": "Senior"
+   },
+   {
+    "num": "12",
+    "name": "Bryce Hayes",
+    "hs": "Heritage",
+    "college": "Norfolk State University",
+    "year": "Freshman"
+   },
+   {
+    "num": "13",
+    "name": "Caleb Hawton-Henley",
+    "hs": "St. Johns College",
+    "college": "Randolph-Macon College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "14",
+    "name": "Nicholas Chambers",
+    "hs": "Collegiate School",
+    "college": "University of Mary Washington",
+    "year": "Junior"
+   },
+   {
+    "num": "15",
+    "name": "Wyatt Osborne",
+    "hs": "South County",
+    "college": "Marymount University",
+    "year": "Freshman"
+   },
+   {
+    "num": "16",
+    "name": "Logan Lucca",
+    "hs": "Flint Hill",
+    "college": "Carleton College",
+    "year": "Freshman"
+   },
+   {
+    "num": "17",
+    "name": "Colin Francis",
+    "hs": "PDG Academy",
+    "college": "Shenandoah University",
+    "year": "Freshman"
+   },
+   {
+    "num": "21",
+    "name": "Tyler Majkowski",
+    "hs": "Gonzaga",
+    "college": "",
+    "year": "Freshman"
+   },
+   {
+    "num": "22",
+    "name": "Colin Madden",
+    "hs": "Gonzaga",
+    "college": "Hamilton College",
+    "year": "Freshman"
+   },
+   {
+    "num": "23",
+    "name": "Matthew Pokorak",
+    "hs": "Forest Park / P27 Academy",
+    "college": "Louisburg College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "25",
+    "name": "Sean Wagner",
+    "hs": "Oakton",
+    "college": "University of Mary Washington",
+    "year": "Sophomore"
+   },
+   {
+    "num": "27",
+    "name": "Truman Leckey",
+    "hs": "Bishop O'Connell",
+    "college": "Eastern Connecticut State University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "36",
+    "name": "Quinn Pak",
+    "hs": "Independence",
+    "college": "Eastern Connecticut State University",
+    "year": "Freshman"
+   },
+   {
+    "num": "39",
+    "name": "Wesley Hall",
+    "hs": "PDG Academy",
+    "college": "UNC Pembroke",
+    "year": "Freshman"
+   },
+   {
+    "num": "",
+    "name": "Liam Bunner",
+    "hs": "Battlefield",
+    "college": "Christopher Newport University",
+    "year": "Freshman"
+   },
+   {
+    "num": "",
+    "name": "Xavier Bologna",
+    "hs": "Independence",
+    "college": "Washington & Jefferson College",
+    "year": "Freshman"
+   },
+   {
+    "num": "",
+    "name": "Jett Bristow",
+    "hs": "Collegiate",
+    "college": "Randolph-Macon College",
+    "year": "Senior"
+   }
+  ],
+  "Sliders": [
+   {
+    "num": "1",
+    "name": "John McMurray",
+    "hs": "Sidwell Friends",
+    "college": "Macalester College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "2",
+    "name": "CJ Chatterton",
+    "hs": "Georgetown Prep",
+    "college": "Randolph-Macon College",
+    "year": "Junior"
+   },
+   {
+    "num": "3",
+    "name": "William Tighe",
+    "hs": "Paul VI",
+    "college": "Shenandoah University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "4",
+    "name": "Jackson Ford",
+    "hs": "Chantilly",
+    "college": "York College",
+    "year": "Senior"
+   },
+   {
+    "num": "5",
+    "name": "Brandon Dalmado",
+    "hs": "Colgan",
+    "college": "University of Valley Forge",
+    "year": "Junior"
+   },
+   {
+    "num": "6",
+    "name": "Luke Harnishfeger",
+    "hs": "Washington-Liberty",
+    "college": "University of Mary Washington",
+    "year": "Junior"
+   },
+   {
+    "num": "7",
+    "name": "Kevin Stephens",
+    "hs": "Woodward Academy",
+    "college": "Washington University in St. Louis",
+    "year": "Junior"
+   },
+   {
+    "num": "8",
+    "name": "Chance Cromer",
+    "hs": "Lebanon",
+    "college": "Washington University in St. Louis",
+    "year": "Sophomore"
+   },
+   {
+    "num": "9",
+    "name": "Mason Bull",
+    "hs": "Wakefield",
+    "college": "University of Lynchburg",
+    "year": "Sophomore"
+   },
+   {
+    "num": "10",
+    "name": "Michael Levy",
+    "hs": "Sidwell Friends",
+    "college": "Kenyon College",
+    "year": "Junior"
+   },
+   {
+    "num": "11",
+    "name": "Caysen Chadha",
+    "hs": "Centreville",
+    "college": "Denison University",
+    "year": "Freshman"
+   },
+   {
+    "num": "13",
+    "name": "Blake Chow",
+    "hs": "Broad Run",
+    "college": "Richard Bland College",
+    "year": "Freshman"
+   },
+   {
+    "num": "14",
+    "name": "Brett Triplett",
+    "hs": "Freedom",
+    "college": "Marymount University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "15",
+    "name": "Michael Kozikowski",
+    "hs": "Tuscarora",
+    "college": "Shenandoah University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "20",
+    "name": "Peter Hoenig",
+    "hs": "Freedom",
+    "college": "Christopher Newport University",
+    "year": "Senior"
+   },
+   {
+    "num": "21",
+    "name": "Parker Hogge",
+    "hs": "Patriot",
+    "college": "Slippery Rock University",
+    "year": "Senior"
+   },
+   {
+    "num": "23",
+    "name": "Blake Sanders",
+    "hs": "Westfield",
+    "college": "University of Mary Washington",
+    "year": "Sophomore"
+   },
+   {
+    "num": "35",
+    "name": "Joseph Tembrina",
+    "hs": "The Heights School",
+    "college": "Franciscan University of Steubenville",
+    "year": "Sophomore"
+   },
+   {
+    "num": "36",
+    "name": "Chase Triplett",
+    "hs": "Freedom",
+    "college": "Roanoke College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "37",
+    "name": "Jaden Buechler",
+    "hs": "West Springfield",
+    "college": "Susquehanna University",
+    "year": "Junior"
+   },
+   {
+    "num": "38",
+    "name": "Caleb Bang",
+    "hs": "Centreville",
+    "college": "Grove City College",
+    "year": "Freshman"
+   },
+   {
+    "num": "42",
+    "name": "Mason Potter",
+    "hs": "Stone Bridge",
+    "college": "Hood College",
+    "year": "Junior"
+   },
+   {
+    "num": "43",
+    "name": "Dylan Young",
+    "hs": "Brooke Point",
+    "college": "Johnson & Wales University",
+    "year": "Senior"
+   },
+   {
+    "num": "44",
+    "name": "Brady Yates",
+    "hs": "Independence",
+    "college": "University of Mary Washington",
+    "year": "Sophomore"
+   }
+  ],
+  "Yard Dogs": [
+   {
+    "num": "1",
+    "name": "Shane Howie",
+    "hs": "Independence",
+    "college": "Marymount University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "2",
+    "name": "Aidan Graham",
+    "hs": "Quince Orchard",
+    "college": "Anne Arundel Community College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "3",
+    "name": "Tyler Turner",
+    "hs": "Potomac Falls",
+    "college": "Hillsdale College",
+    "year": "Senior"
+   },
+   {
+    "num": "4",
+    "name": "Matt Starchville",
+    "hs": "Loudoun County",
+    "college": "Neumann University",
+    "year": "Senior"
+   },
+   {
+    "num": "5",
+    "name": "Matthew Belger",
+    "hs": "Stone Bridge",
+    "college": "Longwood University",
+    "year": "Freshman"
+   },
+   {
+    "num": "6",
+    "name": "Alex Shelkin",
+    "hs": "Forest Park",
+    "college": "Christopher Newport University",
+    "year": "Senior"
+   },
+   {
+    "num": "7",
+    "name": "Jack Hayes",
+    "hs": "Stone Bridge",
+    "college": "Bridgewater College",
+    "year": "Senior"
+   },
+   {
+    "num": "8",
+    "name": "Ben Wells",
+    "hs": "Centreville",
+    "college": "Washington & Jefferson College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "10",
+    "name": "Gavin Sylvester",
+    "hs": "Briar Woods",
+    "college": "Misericordia University",
+    "year": "Freshman"
+   },
+   {
+    "num": "11",
+    "name": "Jorge Sandoval",
+    "hs": "Stone Bridge",
+    "college": "Bridgewater College",
+    "year": "Sophomore"
+   },
+   {
+    "num": "12",
+    "name": "Chandler Valbak",
+    "hs": "Stone Bridge",
+    "college": "Bridgewater College",
+    "year": "Senior"
+   },
+   {
+    "num": "14",
+    "name": "Colin Buckley",
+    "hs": "Langley",
+    "college": "Marymount University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "15",
+    "name": "Andrew Rabberman",
+    "hs": "Quince Orchard",
+    "college": "Methodist University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "16",
+    "name": "Jack Hinton",
+    "hs": "Cosby",
+    "college": "Eastern Mennonite University",
+    "year": "Junior"
+   },
+   {
+    "num": "17",
+    "name": "Owen Hayes",
+    "hs": "Stone Bridge",
+    "college": "Mary Baldwin University",
+    "year": "Freshman"
+   },
+   {
+    "num": "22",
+    "name": "Jordan Rendon",
+    "hs": "Brooke Point",
+    "college": "Methodist University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "23",
+    "name": "Mattox Flatt",
+    "hs": "Paul VI",
+    "college": "Eastern Mennonite University",
+    "year": "Junior"
+   },
+   {
+    "num": "24",
+    "name": "Nick Rock",
+    "hs": "Stone Bridge",
+    "college": "Roanoke College",
+    "year": "Freshman"
+   },
+   {
+    "num": "27",
+    "name": "Michael Zingaro",
+    "hs": "Independence",
+    "college": "Allegheny College",
+    "year": "Freshman"
+   },
+   {
+    "num": "28",
+    "name": "Matthew Bishop",
+    "hs": "Patriot",
+    "college": "Bridgewater College",
+    "year": "Junior"
+   },
+   {
+    "num": "33",
+    "name": "Sean Tracey",
+    "hs": "Briar Woods",
+    "college": "Virginia Wesleyan University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "35",
+    "name": "Bronson Shaikh",
+    "hs": "Stafford",
+    "college": "Methodist University",
+    "year": "Sophomore"
+   },
+   {
+    "num": "44",
+    "name": "Alec Jones",
+    "hs": "Heritage",
+    "college": "Roanoke College",
+    "year": "Junior"
+   }
+  ]
+ }
+}

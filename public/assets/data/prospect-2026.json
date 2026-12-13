@@ -1,0 +1,587 @@
+{
+ "season": 2026,
+ "teams": {
+  "Beltway Bulldogs": {
+   "logo": "beltway-bulldogs.jpg",
+   "head": "Chris Jenkins",
+   "asst": "Felix Perez",
+   "sponsors": [
+    "starr",
+    "sanchez"
+   ],
+   "roster": [
+    {
+     "num": "2",
+     "name": "Grayson Coppage",
+     "hs": "Highland",
+     "college": "Eastern Mennonite",
+     "pos": "P"
+    },
+    {
+     "num": "3",
+     "name": "Desmond Davis",
+     "hs": "Roosevelt Senior High",
+     "college": "Albright College",
+     "pos": "C/OF"
+    },
+    {
+     "num": "4",
+     "name": "Liam Heffernan",
+     "hs": "Briar Woods",
+     "college": "McDaniel College",
+     "pos": "OF"
+    },
+    {
+     "num": "5",
+     "name": "Davis Hinshaw",
+     "hs": "New Hanover",
+     "college": "William Peace",
+     "pos": "OF/P"
+    },
+    {
+     "num": "6",
+     "name": "Luis Sanchez",
+     "hs": "Battlefield",
+     "college": "Grove City College",
+     "pos": "1B/3B"
+    },
+    {
+     "num": "7",
+     "name": "William Friedman",
+     "hs": "Sidwell Friends",
+     "college": "Trinity College",
+     "pos": "P"
+    },
+    {
+     "num": "8",
+     "name": "Carson Poch",
+     "hs": "Westfield",
+     "college": "Paul D. Camp",
+     "pos": "2B/3B"
+    },
+    {
+     "num": "9",
+     "name": "Aiden Poole",
+     "hs": "Stafford",
+     "college": "Richard Bland College",
+     "pos": "1B/P"
+    },
+    {
+     "num": "10",
+     "name": "Brody Pratt",
+     "hs": "Stone Bridge",
+     "college": "Tri-C (Cuyahoga)",
+     "pos": "OF/1B"
+    },
+    {
+     "num": "11",
+     "name": "Aydin Prell",
+     "hs": "McLean",
+     "college": "Dickinson College",
+     "pos": "2B/3B"
+    },
+    {
+     "num": "12",
+     "name": "Connor Quill",
+     "hs": "Tuscarora",
+     "college": "Roanoke College",
+     "pos": "3B/OF"
+    },
+    {
+     "num": "14",
+     "name": "Joshua Radmore",
+     "hs": "Fairfax Homeschool Hawks",
+     "college": "Waynesburg",
+     "pos": "3B/P"
+    },
+    {
+     "num": "15",
+     "name": "Toby Rhodes",
+     "hs": "Osbourn Park",
+     "college": "Virginia Wesleyan",
+     "pos": "C/3B"
+    },
+    {
+     "num": "16",
+     "name": "Joey Todd",
+     "hs": "Wakefield",
+     "college": "Richard Bland College",
+     "pos": "C/1B"
+    },
+    {
+     "num": "17",
+     "name": "Ethan Tourne",
+     "hs": "Hayfield",
+     "college": "CCBC Essex",
+     "pos": "SS/2B"
+    },
+    {
+     "num": "18",
+     "name": "Ryu Utsunomiya",
+     "hs": "McLean",
+     "college": "University of British Columbia",
+     "pos": "C/1B"
+    },
+    {
+     "num": "19",
+     "name": "Graham Weinstein",
+     "hs": "Gonzaga",
+     "college": "Mary Washington",
+     "pos": "P"
+    },
+    {
+     "num": "20",
+     "name": "Elijah Balthazor",
+     "hs": "Carlisle",
+     "college": "CCBC Essex",
+     "pos": "P"
+    }
+   ]
+  },
+  "Capital Blossoms": {
+   "logo": "capital-blossoms.jpg",
+   "head": "Brian Gattoni",
+   "asst": "Richard Aristy and Zach Senders",
+   "sponsors": [
+    "starr",
+    "flasco"
+   ],
+   "roster": [
+    {
+     "num": "2",
+     "name": "Makhai Barber",
+     "hs": "Pallotti",
+     "college": "Carlow",
+     "pos": "C/1B"
+    },
+    {
+     "num": "3",
+     "name": "Brendan Cecka",
+     "hs": "Paul VI",
+     "college": "Marymount",
+     "pos": "C/OF"
+    },
+    {
+     "num": "4",
+     "name": "Tamirat Dahlke",
+     "hs": "Northwest",
+     "college": "Concordia University Wisconsin",
+     "pos": "2B/3B"
+    },
+    {
+     "num": "5",
+     "name": "Carson Day",
+     "hs": "South Lakes",
+     "college": "Waynesburg",
+     "pos": "OF/P"
+    },
+    {
+     "num": "6",
+     "name": "Ryker Hansen",
+     "hs": "Robinson",
+     "college": "Mary Baldwin",
+     "pos": "OF/1B"
+    },
+    {
+     "num": "7",
+     "name": "Dylan Herr",
+     "hs": "Lightridge",
+     "college": "Eastern Mennonite",
+     "pos": "P/SS"
+    },
+    {
+     "num": "8",
+     "name": "Samy Schaefer",
+     "hs": "Robinson",
+     "college": "Albion",
+     "pos": "1B/OF"
+    },
+    {
+     "num": "9",
+     "name": "Michael Marange",
+     "hs": "PDG Academy",
+     "college": "Susquehanna",
+     "pos": "C/1B"
+    },
+    {
+     "num": "10",
+     "name": "Andrew Matthews",
+     "hs": "Alexandria City",
+     "college": "Waynesburg",
+     "pos": "P"
+    },
+    {
+     "num": "11",
+     "name": "Jared Mitchell",
+     "hs": "Lightridge",
+     "college": "Harford",
+     "pos": "OF"
+    },
+    {
+     "num": "12",
+     "name": "Brockton Riley",
+     "hs": "Robinson",
+     "college": "University of Mount Union",
+     "pos": "2B/SS"
+    },
+    {
+     "num": "14",
+     "name": "Baxter Lowell",
+     "hs": "South Burlington",
+     "college": "St. Lawrence",
+     "pos": "3B/1B"
+    },
+    {
+     "num": "15",
+     "name": "Evan Swift",
+     "hs": "Falls Church",
+     "college": "Chatham",
+     "pos": "OF/1B"
+    },
+    {
+     "num": "16",
+     "name": "Ben Shapiro",
+     "hs": "Jackson-Reed",
+     "college": "Knox College",
+     "pos": "3B/2B"
+    },
+    {
+     "num": "17",
+     "name": "Gabe Walker",
+     "hs": "Broadfording Christian Academy",
+     "college": "Community College of Allegheny County",
+     "pos": "SS/P"
+    },
+    {
+     "num": "18",
+     "name": "AJ Williams",
+     "hs": "Forest Park",
+     "college": "Notre Dame of Maryland",
+     "pos": "P/C"
+    },
+    {
+     "num": "19",
+     "name": "Braden Henderson",
+     "hs": "Colonial Forge",
+     "college": "Marymount",
+     "pos": "P/OF"
+    },
+    {
+     "num": "21",
+     "name": "Anthony Duckett",
+     "hs": "Riverdale Baptist",
+     "college": "Lincoln University",
+     "pos": "P/1B"
+    },
+    {
+     "num": "22",
+     "name": "Ian Blacklin",
+     "hs": "Robinson",
+     "college": "St. Olaf",
+     "pos": "C/OF"
+    }
+   ]
+  },
+  "Diamond Ducks": {
+   "logo": "diamond-ducks.jpg",
+   "head": "Mike Olerta",
+   "asst": "Joey Tinsley and Jason Cheifetz",
+   "sponsors": [
+    "starr",
+    "dugout"
+   ],
+   "roster": [
+    {
+     "num": "2",
+     "name": "Jaden Beyer",
+     "hs": "Dominion",
+     "college": "Marymount",
+     "pos": "OF"
+    },
+    {
+     "num": "3",
+     "name": "Deshawn Branch",
+     "hs": "South River",
+     "college": "Hood College",
+     "pos": "OF/2B"
+    },
+    {
+     "num": "4",
+     "name": "Robert Carothers-Ruiz",
+     "hs": "Alexandria City",
+     "college": "Lincoln",
+     "pos": "OF/3B"
+    },
+    {
+     "num": "5",
+     "name": "Jayson Cohen",
+     "hs": "Bethesda-Chevy Chase",
+     "college": "Marymount",
+     "pos": "C/SS"
+    },
+    {
+     "num": "6",
+     "name": "Christopher Connolly",
+     "hs": "Bishop O'Connell",
+     "college": "Nichols College",
+     "pos": "2B/SS"
+    },
+    {
+     "num": "7",
+     "name": "Noah Correll",
+     "hs": "Kettle Run",
+     "college": "Misericordia",
+     "pos": "SS/3B"
+    },
+    {
+     "num": "8",
+     "name": "Hayden Frost",
+     "hs": "Falls Church",
+     "college": "Russell Sage",
+     "pos": "P/SS"
+    },
+    {
+     "num": "9",
+     "name": "Henry Lynner",
+     "hs": "Potomac Falls",
+     "college": "McDaniel College",
+     "pos": "P"
+    },
+    {
+     "num": "10",
+     "name": "Logan Massimo",
+     "hs": "Westfield",
+     "college": "George Mason",
+     "pos": "3B/1B"
+    },
+    {
+     "num": "11",
+     "name": "Kyle McClure",
+     "hs": "John R. Lewis",
+     "college": "Bryant & Stratton",
+     "pos": "3B/P"
+    },
+    {
+     "num": "12",
+     "name": "Sean McMahon",
+     "hs": "West Springfield",
+     "college": "Marymount",
+     "pos": "OF/SS"
+    },
+    {
+     "num": "14",
+     "name": "Amogh Misra",
+     "hs": "Lightridge",
+     "college": "Chatham",
+     "pos": "P"
+    },
+    {
+     "num": "15",
+     "name": "Cooper Ovalle",
+     "hs": "Alexandria City",
+     "college": "Allegheny College",
+     "pos": "C/3B"
+    },
+    {
+     "num": "16",
+     "name": "David Plous",
+     "hs": "Walter Johnson",
+     "college": "University of Scranton",
+     "pos": "P/OF"
+    },
+    {
+     "num": "17",
+     "name": "Dean Reynolds",
+     "hs": "Woodson",
+     "college": "Shenandoah",
+     "pos": "C/1B"
+    },
+    {
+     "num": "18",
+     "name": "AJ Viccora",
+     "hs": "Woodson",
+     "college": "Stevenson",
+     "pos": "C/3B"
+    },
+    {
+     "num": "19",
+     "name": "Jay Vergel",
+     "hs": "Potomac Falls",
+     "college": "Marymount",
+     "pos": "SS/2B"
+    },
+    {
+     "num": "20",
+     "name": "Nate Tsitsibelis",
+     "hs": "McLean",
+     "college": "Elizabethtown College",
+     "pos": "P"
+    }
+   ]
+  },
+  "Potomac River Otters": {
+   "logo": "potomac-river-otters.jpg",
+   "head": "Zach Hecker",
+   "asst": "Alec Grosser and Hill Naski",
+   "sponsors": [
+    "starr",
+    "sixtool"
+   ],
+   "roster": [
+    {
+     "num": "2",
+     "name": "Zach Courtney",
+     "hs": "BDHS",
+     "college": "York College",
+     "pos": "2B/3B"
+    },
+    {
+     "num": "3",
+     "name": "Craig Gantt",
+     "hs": "Great Mills",
+     "college": "Christian Community College",
+     "pos": "OF"
+    },
+    {
+     "num": "4",
+     "name": "Joe Lund",
+     "hs": "Battlefield",
+     "college": "Waynesburg",
+     "pos": "1B/P"
+    },
+    {
+     "num": "5",
+     "name": "Thomas McGinn",
+     "hs": "Independence",
+     "college": "Penn State York",
+     "pos": "P"
+    },
+    {
+     "num": "6",
+     "name": "Daryl Nicholas",
+     "hs": "Archbishop Carroll",
+     "college": "Prince George's Community College",
+     "pos": "OF/P"
+    },
+    {
+     "num": "7",
+     "name": "Boston Parker",
+     "hs": "Robinson",
+     "college": "Frostburg State",
+     "pos": "P"
+    },
+    {
+     "num": "8",
+     "name": "Blake Reavill",
+     "hs": "John Champe",
+     "college": "Averett",
+     "pos": "SS/2B"
+    },
+    {
+     "num": "9",
+     "name": "Matt Roeder",
+     "hs": "Falls Church",
+     "college": "Keuka College",
+     "pos": "P"
+    },
+    {
+     "num": "10",
+     "name": "Jason Seeber",
+     "hs": "The Potomac School",
+     "college": "Carleton College",
+     "pos": "3B/2B"
+    },
+    {
+     "num": "11",
+     "name": "Charlie Siegel",
+     "hs": "Churchill",
+     "college": "Chatham",
+     "pos": "OF/1B"
+    },
+    {
+     "num": "12",
+     "name": "Aiden Simoneau",
+     "hs": "Woodbridge",
+     "college": "Marymount",
+     "pos": "1B/P"
+    },
+    {
+     "num": "14",
+     "name": "Marco Smith",
+     "hs": "Colgan",
+     "college": "Harford Community College",
+     "pos": "C/OF"
+    },
+    {
+     "num": "15",
+     "name": "Miguel Smith",
+     "hs": "Colgan",
+     "college": "Harford Community College",
+     "pos": "SS/2B"
+    },
+    {
+     "num": "16",
+     "name": "Daniel Tapp",
+     "hs": "Boys' Latin School of Maryland",
+     "college": "Houghton",
+     "pos": "C/1B"
+    },
+    {
+     "num": "17",
+     "name": "Caleb Willis",
+     "hs": "Kettle Run",
+     "college": "Widener",
+     "pos": "OF/P"
+    },
+    {
+     "num": "18",
+     "name": "Victor Veyan",
+     "hs": "Woodson",
+     "college": "Manor College",
+     "pos": "3B/SS"
+    },
+    {
+     "num": "19",
+     "name": "Noah Winters",
+     "hs": "Robinson",
+     "college": "Eastern Mennonite",
+     "pos": "C/SS"
+    },
+    {
+     "num": "20",
+     "name": "Jack Dwyer",
+     "hs": "Fairfax",
+     "college": "Undecided",
+     "pos": "OF"
+    }
+   ]
+  }
+ },
+ "sponsors": {
+  "starr": [
+   "Starr Hill Tysons",
+   "https://www.starrhilltysons.com/",
+   null
+  ],
+  "sanchez": [
+   "The Mike Sanchez Team (Rate)",
+   "https://www.rate.com/loan-officers/mike-sanchez-860048",
+   "rate-mike-sanchez.png"
+  ],
+  "flasco": [
+   "Kathleen Flasco, Samson Properties",
+   "https://kathleenflasco.samsonproperties.net/",
+   "kathleen-flasco.png"
+  ],
+  "dugout": [
+   "The Dugout",
+   "https://thedugoutalx.com/",
+   "the-dugout.png"
+  ],
+  "sixtool": [
+   "6-Tool",
+   "https://6-tool.com/",
+   "6-tool.png"
+  ]
+ }
+}
